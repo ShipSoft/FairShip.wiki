@@ -29,8 +29,8 @@ Upon completion you should be able to compile FairShip soft inside container.
 
 ## Test
 
-  ./vm/run.sh bash # login to VM container with synced folder
-  cd /opt/ship/ # this is folder you FairShip is mounted to
+    ./vm/run.sh bash # login to VM container with synced folder
+    cd /opt/ship/ # this is folder you FairShip is mounted to
   mkdir build
 cd build
 cmake ..
