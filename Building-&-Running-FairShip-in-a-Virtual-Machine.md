@@ -24,9 +24,11 @@ after you’ve installed all prerequisites, simply checkout FairShip from git to
     cd FairShip
     ./vm/start.sh
 
-this will create & start VM proxy container (inside VirtualBox) that will download images of all required software and linux image with all run-time libraries & compilers installed. It will take some time (download of ~2GB) and space on you HDD (~4GB). As it finishes, it will mount you current folder to VM container at /opt/ship via NFS, so it may ask your MacOSX root password in the process.
+On MAC it will create & start VM proxy container (inside VirtualBox) that will download images of all required software and linux image with all run-time libraries & compilers installed. It will take some time (download of ~2GB) and space on you HDD (~4GB). As it finishes, it will mount you current folder to VM container at /opt/ship via NFS, so it may ask your MacOSX root password in the process.
 
-Upon completion you should be able to compile FairShip soft inside container:
+On Linux it will just download docker container image into docker and will be ready to start as soon as download completes.
+
+Upon completion you should be able to build FairShip soft inside docker container:
 
     vm/build_ship.sh
 
