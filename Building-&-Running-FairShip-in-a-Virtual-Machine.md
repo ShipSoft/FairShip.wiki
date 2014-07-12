@@ -6,15 +6,16 @@ Here are short instructions how to build & run SHIP software using Virtual Machi
    * 4GB+ HDD free
 
 ### MAC:
+
    * Mac OS X 10.7+
    * Virtual Box 4.3.12 (https://www.virtualbox.org/wiki/Downloads)
    * Vagrant 1.6.3 (https://dl.bintray.com/mitchellh/vagrant/vagrant_1.6.3.dmg)
+
 ### Linux:
 
    * SLC6 or any Linux with cgroups support (see https://docs.docker.com/installation/centos/)
    * Docker 1.0.0+ (yum install docker-io; service docker start)
    * Vagrant 1.6.3 (https://dl.bintray.com/mitchellh/vagrant/vagrant_1.6.3.dmg)
-
 
 ## Instructions
 after you’ve installed all prerequisites, simply checkout FairShip from git to any directory (say at $HOME): 
