@@ -26,18 +26,33 @@ after you’ve installed all prerequisites, simply checkout FairShip from git to
 
 this will create & start VM proxy container (inside VirtualBox) that will download images of all required software and linux image with all run-time libraries & compilers installed. It will take some time (download of ~2GB) and space on you HDD (~4GB). As it finishes, it will mount you current folder to VM container at /opt/ship via NFS, so it may ask your MacOSX root password in the process.
 
-Upon completion you should be able to compile FairShip soft inside container.
+Upon completion you should be able to compile FairShip soft inside container:
 
-## Test
+    vm/build_ship.sh
 
-    ./vm/run.sh bash # login to VM container with synced folder
-    cd /opt/ship/ # this is folder you FairShip is mounted to
-    mkdir build
-    cd build
-    cmake ..
-    make -j2
-    source ./config.sh
-    python macro/run_simScript.py
+output should look like this:
+
+    CMake Warning (dev) in CMakeLists.txt:
+      Syntax Warning in cmake code at
+    
+        /opt/ship/CMakeLists.txt:231:143
+    
+      Argument not separated from preceding token by whitespace.
+    This warning is for project developers.  Use -Wno-dev to suppress it.
+    ...
+     96%] Building CXX object genfit/CMakeFiles/genfit.dir/trackReps/src/RKTools.cc.o
+    [ 96%] Building CXX object genfit/CMakeFiles/genfit.dir/trackReps/src/RKTrackRep.cc.o
+    [ 97%] Building CXX object genfit/CMakeFiles/genfit.dir/utilities/src/HelixTrackModel.cc.o
+    [ 98%] Building CXX object genfit/CMakeFiles/genfit.dir/utilities/src/MeasurementCreator.cc.o
+    Linking CXX shared library ../lib/libgenfit.so
+    [ 98%] Built target genfit
+    Scanning dependencies of target libgenfit.rootmap
+    [100%] Generating ../lib/libgenfit.rootmap
+    [100%] Built target libgenfit.rootmap
+
+Upon successful building you can run one of ShipSoft scripts:
+
+    ./vm/run.sh 'cd /opt/ship/build; . ./config.sh; macro/run_simScript.py'
 
 output should look like this:
 
@@ -54,12 +69,18 @@ output should look like this:
     Parameter file is  ship.params.Pythia8-TGeant4.root
     Real time  47.9719479084  s, CPU time  38.64 s
 
-(there is a shortcut for this rebuilding steps: `./vm/build_ship.sh`)
-Just to run run_simScript.py script upon compilation:
+## Test
 
-`./vm/run.sh 'cd /opt/ship/build; . ./config.sh; macro/run_simScript.py'`
+If you want to build & run manually, you can:
 
-If everything went well, you should see similar output as to running python from inside docker container
+    ./vm/run.sh bash # login to VM container with synced folder
+    cd /opt/ship/ # this is folder you FairShip is mounted to
+    mkdir build
+    cd build
+    cmake ..
+    make -j2
+    source ./config.sh
+    macro/run_simScript.py
 
 ## Cleanup (MAC)
 you can logout from VM and halt (or pause) it:
