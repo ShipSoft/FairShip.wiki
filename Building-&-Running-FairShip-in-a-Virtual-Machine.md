@@ -76,7 +76,7 @@ If you want to update container, change to FairShip folder and run
 
     ./vm/update.sh
 
-## Teardown
+## Teardown (MAC OS X)
 To destroy VM completely, run VirtualBox and remove FairShip_... machine or use helper script:
 
     vm/destroy.sh 
