@@ -60,7 +60,7 @@ Just to run run_simScript.py script upon compilation:
 
 If everything went well, you should see similar output as to running python from inside docker container
 
-## Cleanup
+## Cleanup (MAC)
 you can logout from VM and halt (or pause) it:
 
     > exit
@@ -76,7 +76,7 @@ If you want to update container, change to FairShip folder and run
 
     ./vm/update.sh
 
-## Teardown (MAC OS X)
+## Teardown (MAC)
 To destroy VM completely, run VirtualBox and remove FairShip_... machine or use helper script:
 
     vm/destroy.sh 
