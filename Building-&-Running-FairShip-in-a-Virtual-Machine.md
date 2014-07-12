@@ -1,4 +1,3 @@
-
 Here are short instructions how to build & run SHIP software using Virtual Machines:
 
 ## Prerequisites:
@@ -29,14 +28,15 @@ this will create & start VM proxy container (inside VirtualBox) that will downlo
 Upon completion you should be able to compile FairShip soft inside container.
 
 ## Test
-`./vm/run.sh bash # login to VM container with synced folder`
-`cd /opt/ship/ # this is folder you FairShip is mounted to`
-`mkdir build`
-`cd build`
-`cmake ..`
-`make -j2`
-`. ./config.sh`
-`python macro/run_simScript.py`
+
+  ./vm/run.sh bash # login to VM container with synced folder
+  cd /opt/ship/ # this is folder you FairShip is mounted to
+  mkdir build
+cd build
+cmake ..
+make -j2
+. ./config.sh
+python macro/run_simScript.py
 
 output should look like this:
 `System during compilation: Scientific Linux CERN SLC release 6.5 (Carbon)`
