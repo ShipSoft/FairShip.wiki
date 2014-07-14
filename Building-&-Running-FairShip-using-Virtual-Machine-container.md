@@ -2,8 +2,8 @@ Here are short instructions how to build & run SHIP software using Virtual Machi
 
 ## Prerequisites:
 ### General:
-   * 4GB RAM
-   * 4GB+ HDD free
+   * 4GB RAM 
+   * 4GB+ HDD free (in case of Linux, on /var partition)
 
 ### MAC:
 
