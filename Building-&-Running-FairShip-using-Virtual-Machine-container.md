@@ -70,6 +70,22 @@ output should look like this:
     Output file is  ship.Pythia8-TGeant4.root
     Parameter file is  ship.params.Pythia8-TGeant4.root
     Real time  47.9719479084  s, CPU time  38.64 s
+## Running simulation & event display
+
+to run simulation suitable for EventDisplay, you have to:
+
+    ./vm/run.sh 'cd /opt/ship/build; . ./config.sh; macro/run_simScript.py --Pythia8 --display'
+
+to run EventDisplay:
+
+    vm/vnc_server.sh
+
+run VNC Viewer (e.g. [RealVNC](http://www.realvnc.com/download/)) to open vnc://localhost:6900 (MAC) or  vnc://localhost:5900 (Linux), right click, Xterm
+
+    cd build
+    python -i macro/eventDisplay.py --Pythia8
+
+after you've finished, close VNC client and stop VNC server by ^C.
 
 ## Test
 
