@@ -1,16 +1,17 @@
 I will try to submit my findings on the output of 'run_simPythia.py' which is located in '.../ShipSoft/FairShip/macro' here. Please help to improve this collection in order to help newcomers get along!
 
-The script produces 4 .root files
-1. FairRunInfo_ship.Pythia8-TGeant4.root
+The script produces 4 .root files:
+
+**1. FairRunInfo_ship.Pythia8-TGeant4.root**
 which contains information (TH1) about the running process (Memory vs. Event, Memory vs. Time, Time per Event, Time vs. Event)
 
-2. geofile_full.Pythia8-TGeant4.root
+**2. geofile_full.Pythia8-TGeant4.root**
 containing a TGeoManager. Not really clear what this is helpful for (freely adapted from Thomas).
 
-3. ship.params.Pythia8-TGeant4.root
+**3. ship.params.Pythia8-TGeant4.root**
 Not clear at all what thi is helpful for (freely adapted from Thomas)
 
-4. ship.Pythia8-TGeant4.root
+**4. ship.Pythia8-TGeant4.root**
 which contains the Event and detector information!
 Here the KEYs for the file:
   KEY: TFolder    cbmroot;1    Main Folder
@@ -23,7 +24,7 @@ I only see the sence in the TTree, consisting of a long list of Branches
 TTree cbmsim BranchList
 ******************************************************************************
 * Tree    :cbmsim    : /cbmroot
-******************************************************************************
+
 *Br    0 :MCTrack   : Int_t cbmroot.Stack.MCTrack_                       
 *Br    1 :MCTrack.fUniqueID : UInt_t fUniqueID[cbmroot.Stack.MCTrack_]    
 *Br    2 :MCTrack.fBits : UInt_t fBits[cbmroot.Stack.MCTrack_]             
@@ -92,12 +93,12 @@ TTree cbmsim BranchList
 *Br   80 :MCEventHeader.fB : Double32_t cbmroot.Event.MCEventHeader.fB    
 *Br   81 :MCEventHeader.fNPrim : Int_t cbmroot.Event.MCEventHeader.fNPrim   
 *Br   82 :MCEventHeader.fIsSet : Bool_t cbmroot.Event.MCEventHeader.fIsSet  
-*Br   83 :MCEventHeader.fRotX : Double32_t cbmroot.Event.MCEventHeader.fRotX
-*Br   84 :MCEventHeader.fRotY : Double32_t cbmroot.Event.MCEventHeader.fRotY
-*Br   85 :MCEventHeader.fRotZ : Double32_t cbmroot.Event.MCEventHeader.fRotZ
+*Br   83 :MCEventHeader.fRotX : Double32_t cbmroot.Event.MCEventHeader.fRotX  
+*Br   84 :MCEventHeader.fRotY : Double32_t cbmroot.Event.MCEventHeader.fRotY  
+*Br   85 :MCEventHeader.fRotZ : Double32_t cbmroot.Event.MCEventHeader.fRotZ  
 
-*Br   86 :GeoTracks : Int_t cbmroot.MCGeoTrack.GeoTracks_                   
-*Br   87 :GeoTracks.fUniqueID : UInt_t fUniqueID[cbmroot.MCGeoTrack.GeoTracks_]                 
+*Br   86 :GeoTracks : Int_t cbmroot.MCGeoTrack.GeoTracks_                    
+*Br   87 :GeoTracks.fUniqueID : UInt_t fUniqueID[cbmroot.MCGeoTrack.GeoTracks_]                  
 *Br   88 :GeoTracks.fBits : UInt_t fBits[cbmroot.MCGeoTrack.GeoTracks_]     
 *Br   89 :GeoTracks.fGeoAtt : UInt_t fGeoAtt[cbmroot.MCGeoTrack.GeoTracks_] 
 *Br   90 :GeoTracks.fLineColor : Short_t fLineColor[cbmroot.MCGeoTrack.GeoTracks_]              
@@ -114,7 +115,7 @@ TTree cbmsim BranchList
 *Br  101 :GeoTracks.fPointsSize : Int_t fPointsSize[cbmroot.MCGeoTrack.GeoTracks_]      
 *Br  102 :GeoTracks.fNpoints : Int_t fNpoints[cbmroot.MCGeoTrack.GeoTracks_]
 *Br  103 :GeoTracks.fPoints : Double_t fPoints[cbmroot.MCGeoTrack.GeoTracks_]
-
+******************************************************************************
 
 Basically MC information, Geo information (not clear yet, I guess for eventDisplay, colors and stuff), MCEventHeader (not clear yet) and numerous variables for each detector component defined in the .../ShipSoft/FairShip directory. Most of these are arrays in which each entry represents a particle hit. The Tree entries represent one MC event each.
 Units: GeV, cm, ns
@@ -143,8 +144,8 @@ Z = -10000 -> target
 X = Y = 0 -> on beam axis
 T = 0 -> decay of strile neutrino N
 
-![ShiP Detector Setup](http://ship.web.cern.ch/ship/snoopy-ps2-annontated.jpg)
+<img src="http://ship.web.cern.ch/ship/snoopy-ps2-annontated.jpg" alt="ShiP Detector Setup" width="700px" />
 
-The 'vetoPoint' Branches contain the veto and all 4 tracking chambers (Z = -2390, 1510, 1710, 2150, 2370) with width of 20 each.
-'muonPoint' (green in figure) (Z between 2480 and 2520)
-'ecalPoint' (magenta in figure) (Z between 2400 and 2480)
+The 'vetoPoint' Branches contain the veto and all 4 tracking chambers (Z = -2390, 1510, 1710, 2150, 2370) with width of 20 each; 
+'muonPoint' (green in figure) (Z between 2480 and 2520); 
+'ecalPoint' (magenta in figure) (Z between 2400 and 2480);
