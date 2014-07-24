@@ -157,7 +157,7 @@ q,r,s) X,Y,Z : point where detector is hit
 For now the basic detector as in the figure is implemented:    
 Z axis along beam axis    
 Z = 0 where the Decay volume starts    
-Z = -10000 -> target    
+Z = -9900 -> target    
 X = Y = 0 -> on beam axis    
 T = 0 -> decay of strile neutrino N    
 <br />
