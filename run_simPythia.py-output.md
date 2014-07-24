@@ -34,15 +34,15 @@ Br    8 :MCTrack.fStartX : Double32_t fStartX[cbmroot.Stack.MCTrack_]
 Br    9 :MCTrack.fStartY : Double32_t fStartY[cbmroot.Stack.MCTrack_]     
 Br   10 :MCTrack.fStartZ : Double32_t fStartZ[cbmroot.Stack.MCTrack_]      
 Br   11 :MCTrack.fStartT : Double32_t fStartT[cbmroot.Stack.MCTrack_]    
-Br   12 :MCTrack.fNPoints : Int_t fNPoints[cbmroot.Stack.MCTrack_] 
+Br   12 :MCTrack.fNPoints : Int_t fNPoints[cbmroot.Stack.MCTrack_]       
 <br />
 Br   13 :vetoPoint : Int_t cbmroot.veto.vetoPoint_                    
 Br   14 :vetoPoint.fUniqueID : UInt_t fUniqueID[cbmroot.veto.vetoPoint_]    
 Br   15 :vetoPoint.fBits : UInt_t fBits[cbmroot.veto.vetoPoint_]      
-Br   16 :vetoPoint.fLinks : set<FairLink> fLinks[cbmroot.veto.vetoPoint_] 
-Br   17 :vetoPoint.fPersistanceCheck :                                
+Br   16 :vetoPoint.fLinks : set<FairLink> fLinks[cbmroot.veto.vetoPoint_]    
+Br   17 :vetoPoint.fPersistanceCheck : Bool_t fPersistanceCheck[cbmroot.veto.vetoPoint_]      
 Br   18 :vetoPoint.fVerbose : Int_t fVerbose[cbmroot.veto.vetoPoint_]    
-Br   19 :vetoPoint.fDefaultType :                                   
+Br   19 :vetoPoint.fDefaultType : Int_t DefaultType[cbmroot.veto.vetoPoint_]    
 Br   20 :vetoPoint.fTrackID : Int_t fTrackID[cbmroot.veto.vetoPoint_]   
 Br   21 :vetoPoint.fEventId : UInt_t fEventId[cbmroot.veto.vetoPoint_]    
 Br   22 :vetoPoint.fPx : Double32_t fPx[cbmroot.veto.vetoPoint_]         
