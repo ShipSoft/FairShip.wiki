@@ -134,7 +134,7 @@ Br  102 :GeoTracks.fNpoints : Int_t fNpoints[cbmroot.MCGeoTrack.GeoTracks_]
 Br  103 :GeoTracks.fPoints : Double_t fPoints[cbmroot.MCGeoTrack.GeoTracks_]      
 ***************************************************************************** 
 <br />
-Basically MC information, Geo information (not clear yet, I guess for eventDisplay, colors and stuff), MCEventHeader (not clear yet) and numerous variables for each detector component defined in the .../ShipSoft/FairShip directory. Most of these are arrays (when you call TTree.MakeClass() function the maximal length in square brackets is set to MCTrack 2533, veto 40, ecal: 258, muon 523, Geo 1151, it makes sense to increase these numbers since several events will cause more detector hits than can be dealt with with these small arrays!) in which each entry represents a particle hit. The Tree entries represent one MC event each.<br />
+Basically MC information, Geo information (not clear yet, I guess for eventDisplay, colors and stuff), MCEventHeader (not clear yet) and numerous variables for each detector component defined in the .../ShipSoft/FairShip directory. Most of these are arrays in which each entry represents a particle hit. The Tree entries represent one MC event each.<br />
 **Units: GeV, cm, ns**<br />
 <br />
 a) number of particles that hit the component during that event    
