@@ -4,4 +4,5 @@ Please, place requests below
 (in arbitrary form for the moment)
 ***
     | Name | Status | Amount | Description 
+    --------------------------------------------------------
     |      |        |        |      
