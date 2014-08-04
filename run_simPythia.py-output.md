@@ -159,7 +159,7 @@ Z axis along beam axis
 Z = 0 where the Decay volume starts    
 Z = -9900 -> target    
 X = Y = 0 -> on beam axis    
-T = 0 -> decay of strile neutrino N    
+T = 0 -> decay of sterile neutrino N    
 <br />
 <img src="http://ship.web.cern.ch/ship/snoopy-ps2-annontated.jpg" alt="ShiP Detector Setup" width="700px" />
 <br />
