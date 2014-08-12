@@ -1,6 +1,6 @@
 ## SHIP Software tutorial structure
 
-Topic | Description              | Time | By 
+Topic | Description              | T | By 
 :--- | ------------------------ | ------ | ----
 Setup | Setup, starting, git, VMs, …   | `40m` | Fons, Andrey
 FairRoot | Intro to FairRoot framework | `1h`   | *Mohammad?*
