@@ -1,10 +1,10 @@
 ## SHIP Software tutorial structure
 
-Topic | Description              | Time | By 
+Topic | Description              | Time (hours) | By 
 :--- | ------------------------- | ----:| ----:
-Setup | Setup, starting, git, VMs, …                  | 40m | Fons, Andrey
-FairRoot | Intro to FairRoot framework                | 1h  | *Mohammad?*
-Examples | HNL decay, nu background with Genie, …     | 1h  | Thomas
-Detector Geom | Implemented detector geometries       | 40m | *???*
-Fitting | Track fit, genfit package                   | 40m | Sebastian Neubert
-MC prod | MC requests, running on external nodes, …   | 40m | Andrey
+Setup | Setup, starting, git, VMs, …                  | 0.5 | Fons, Andrey
+FairRoot | Intro to FairRoot framework                | 1  | *Mohammad?*
+Examples | HNL decay, nu background with Genie, …     | 1  | Thomas
+Detector Geom | Implemented detector geometries       | 0.5 | *???*
+Fitting | Track fit, genfit package                   | 0.5 | Sebastian Neubert
+MC prod | MC requests, running on external nodes, …   | 0.5 | Andrey
