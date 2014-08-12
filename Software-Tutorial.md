@@ -1,7 +1,7 @@
 ## SHIP Software tutorial structure
 
 Topic | Description              | Time (hours) | By 
-:--- | ------------------------- | ----:| ----:
+:---- | ------------------------ | ------------:|:----:
 Setup | Setup, starting, git, VMs, …                  | 0.5 | Fons, Andrey
 FairRoot | Intro to FairRoot framework                | 1  | *Mohammad?*
 Examples | HNL decay, nu background with Genie, …     | 1  | Thomas
