@@ -1,4 +1,4 @@
-## SHIP Software tutorial structure (Sept 26)
+## SHIP Software tutorial structure (Sept 26, 2014)
 
 Topic | Description              | Time (hours) | By 
 :---- | ------------------------ | ------------:|:----:
