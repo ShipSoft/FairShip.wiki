@@ -7,4 +7,4 @@ FairRoot | Intro to FairRoot framework | 1h    | *Mohammad?*
 Examples | HNL decay, nu background with Genie, … | 1h    | Thomas
 Detector Geometries | Implemented detector geometries | 40m    | *???*
 Fitting | Track fit, genfit package | 40m    | Sebastian Neubert
-MC production | MC requests, running on external nodes, … | 40m | Andrey
+MC prod | MC requests, running on external nodes, … | 40m | Andrey
