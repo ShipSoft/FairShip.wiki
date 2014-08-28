@@ -139,12 +139,12 @@ Basically MC information, Geo information (not clear yet, I guess for eventDispl
 <br />
 a) number of particles that hit the component during that event    
 b) UniqueID (no idea, seems to be set to 0)    
-c) Bits (no idea, seems to be set to 0)    
+c) Bits (no idea, all the same value, so maybe memory usage per event?)    
 d) Links (no idea)    
 e) PersistanceCheck (no idea, seems to be set to 1)                                      
 f) Verbose (no idea, seems to be set to 0)     
 g) DefaultType (no idea, seems to be set to 0)          
-h) TrackID (not clear yet)     
+h) TrackID (not clear yet: supposed to be a link to MC truth info, but many values are -2 !?)     
 i) EventId (no idea, seems to be set to 0)        
 j,k,l) Px, Py, Pz: momentum component when detector is hit [GeV]    
 m) Time evolved since decay of N particle [ns]     
@@ -163,6 +163,7 @@ T = 0 -> decay of sterile neutrino N
 <br />
 <img src="http://ship.web.cern.ch/ship/snoopy-ps2-annontated.jpg" alt="ShiP Detector Setup" width="700px" />
 <br />
+The following changed slightly since I started writing this: 
 The 'vetoPoint' Branches contain the veto and all 4 tracking chambers (Z = -2390, 1510, 1710, 2150, 2370, Detector ID 16-19, 23-26, 29-32, 35-38, 41-44) with width of 20 each. Each of these areas consists of 4 layers, so a particle going through on all will leave 20 entries in the vetoPoint branches; <br />
 'muonPoint' (green in figure) (Z between 2480 and 2520, DetectorID 45); <br />
 'ecalPoint' (magenta in figure) (Z between 2400 and 2480, DetectorID 46);<br />
