@@ -54,7 +54,7 @@ output should look like this:
 
 Upon successful building you can run one of ShipSoft scripts:
 
-    ./vm/run.sh 'cd /opt/ship/build; . ./config.sh; macro/run_simScript.py'
+    ./vm/run.sh 'cd build; . ./config.sh; macro/run_simScript.py'
 
 output should look like this:
 
@@ -74,7 +74,7 @@ output should look like this:
 
 to run simulation suitable for EventDisplay, you have to:
 
-    ./vm/run.sh 'cd /opt/ship/build; . ./config.sh; macro/run_simScript.py --Pythia8 --display'
+    ./vm/run.sh 'cd build; . ./config.sh; macro/run_simScript.py --Pythia8 --display'
 
 to run EventDisplay:
 
@@ -92,7 +92,7 @@ after you've finished, close VNC client and stop VNC server by ^C.
 If you want to build & run manually, you can:
 
     ./vm/run.sh bash # login to VM container with synced folder
-    cd /opt/ship/ # this is folder you FairShip is mounted to
+    cd /opt/ship/FairShip # this is folder you FairShip is mounted to
     mkdir build
     cd build
     cmake ..
