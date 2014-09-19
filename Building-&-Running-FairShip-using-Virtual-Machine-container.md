@@ -24,7 +24,7 @@ after you’ve installed all prerequisites, simply checkout FairShip from git to
     cd FairShip
     ./vm/start.sh
 
-On MAC it will create & start VM proxy container (inside VirtualBox) that will download images of all required software and linux image with all run-time libraries & compilers installed. It will take some time (download of ~2GB) and space on you HDD (~4GB). As it finishes, it will mount you current folder to VM container at /opt/ship via NFS, so it may ask your MacOSX root password in the process.
+On MAC it will create & start VM proxy container (inside VirtualBox) that will download images of all required software and linux image with all run-time libraries & compilers installed. It will take some time (download of ~2GB) and space on you HDD (~4GB). As it finishes, it will mount you current folder to VM container at /opt/ship/FairShip via NFS, so it may ask your MacOSX root password in the process.
 
 On Linux it will just download docker container image into docker and will be ready to start as soon as download completes.
 
@@ -37,7 +37,7 @@ output should look like this:
     CMake Warning (dev) in CMakeLists.txt:
       Syntax Warning in cmake code at
     
-        /opt/ship/CMakeLists.txt:231:143
+        /opt/ship/FairShip/CMakeLists.txt:231:143
     
       Argument not separated from preceding token by whitespace.
     This warning is for project developers.  Use -Wno-dev to suppress it.
@@ -64,7 +64,7 @@ output should look like this:
                                x86_64
     FairShip setup for Pythia8 to produce 100 events
     FairRootManager::OpenOutFile("ship.Pythia8-TGeant4.root")
-    [INFO   ] Media file used : /opt/ship/geometry/media.geo
+    [INFO   ] Media file used : /opt/ship/FairShip/geometry/media.geo
     …
     Macro finished succesfully.
     Output file is  ship.Pythia8-TGeant4.root
