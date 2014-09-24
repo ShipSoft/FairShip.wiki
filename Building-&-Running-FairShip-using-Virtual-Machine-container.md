@@ -83,6 +83,7 @@ to run EventDisplay:
 run VNC Viewer (e.g. [RealVNC](http://www.realvnc.com/download/)) to open vnc://localhost:6900 (MAC) or  vnc://localhost:5900 (Linux), right click, Xterm
 
     cd build
+    . config.sh
     python -i macro/eventDisplay.py --Pythia8
 
 after you've finished, close VNC client and stop VNC server by ^C.
