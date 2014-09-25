@@ -278,10 +278,14 @@ Please always follow the recommendations below:
 * always provide a meaningful commit comment
 * commit comments should be like as below, so that they show up correctly e.g. when people do `git l`:
 
-    first version of a pythia interface # this line should be a short 1 liner
+        first version of a pythia interface # this line should be a short 1 liner
 
-    Here, you may write a few more lines if needed
+        Here, you may write a few more lines if needed
 
-## Need help? (in other words you've ended up in a total mess) 
+## Need help? 
 
 Feel free to drop a mail to ship-software at CERN, and we'll be happy to help you :-) !
+
+## Acknowledgement
+
+Original text by Colin Bernet.
