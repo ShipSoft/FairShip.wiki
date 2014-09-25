@@ -1,7 +1,3 @@
-# Git Tutorial for SHiP Software
-
-## Overview 
-
 This page should allow new Git users to get started with the SHiP software, 
 and describes the workflow for accessing and contributing SHiP code. 
 
