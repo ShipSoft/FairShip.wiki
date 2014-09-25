@@ -26,7 +26,7 @@ Then, [upload your ssh key to GitHub](https://help.github.com/articles/generatin
 You won't be allowed to "push" your modifications to [the official repositories for the SHiP software](https://github.com/ShipSoft).
 Still, you will want to contribute code at some point. The solution is to clone (we say "fork") the official repository on your GitHub account, 
 so that you have your own version of the repository hosted on GitHub. You will then push modifications from your local machine to your fork on GitHub.
-Then, you will use GitHub to ask the SHiP software administrators to pull these modifications from your fork. A tutorial showing how to do this is provided [[here|#contributing-code]].
+Then, you will use GitHub to ask the SHiP software administrators to pull these modifications from your fork. A tutorial showing how to do this is provided [[here|Git-Tutorial-for-SHiP#contributing-code]].
 
 But first, let us fork the official SHiP software repository FairShip. To do that, sign in your GitHub account and go to [FairShip on GitHub](https://github.com/ShipSoft/FairShip). Then click on the Fork button at the top right of the page. 
 You should be redirected to your own version of the repository, which is at this point identical to the official version of the repository. 
