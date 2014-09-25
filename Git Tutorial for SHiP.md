@@ -213,76 +213,71 @@ Check the results:
     -- use the web interface of GitHub to see that origin/master has been updated correctly -- 
 
 ## Contributing code 
-#ContributingCode
 
-The FCCSW package contains a test directory for git. In this section, you will add a simple text file to this directory, and contribute this text file to the official FCCSW repository.  
+In this section, you will add a simple text file to this directory, and contribute this text file to the official FairShip repository.  
 
 Let's first create a branch for these modifications: 
-<pre>
-git checkout -b git_test
-git branch
->
-* git_test
-  master
-</pre>
+
+    $ git checkout -b git_test
+    $ git branch
+    * git_test
+      master
 
 Now let's create the text file in the working directory: 
-<pre>
-mkdir Tests/Git/YOUR_USER_NAME
-cd Tests/Git/YOUR_USER_NAME
-echo "my text contents" > my_file.txt
-cat my_file.txt
-</pre>
+
+    $ mkdir YOUR_USER_NAME
+    $ cd YOUR_USER_NAME
+    $ echo "my text contents" > my_file.txt
+    $ cat my_file.txt
+    my text contents
 
 Then, let's commit the new directory with its text file to the git_test branch
-<pre>
-git add .  # add the current directory (YOUR_USER_NAME)
-git commit -m 'testing git'
-git l
-</pre>
 
-Now that the change has been committed to the local repository, we need to push it to your github fork:
-<pre>
-git push origin git_test
-</pre>
-Go to your FCCSW repository on github, and select the new branch in the drop-down menu. You should see the new file there. 
+    $ git add .  # add the current directory (YOUR_USER_NAME)
+    $ git commit -m 'testing git'
+    $ git l
 
-Finally, click on pull request, and wait for one of the FCCSW administrators to approve it. You will be notified by mail. 
+Now that the change has been committed to the local repository, we need to push it to your GitHub fork:
+
+    $ git push origin git_test
+
+Go to your FairShip repository on GitHub, and select the new branch in the drop-down menu. You should see the new file there. 
+
+Finally, click on pull request, and wait for one of the FairShip administrators to approve it. You will be notified by mail. 
 
 Congratulations! 
 
----++ Summary
+## Summary
 
----+++ Our code development workflow
+### Our code development workflow
 
-You will be using (at least) 3 versions of the FCCSW repository: 
-   1 The official FCCSW on github
-   2 Your fork of FCCSW on github
-   3 Your local repository on AFS
+You will be using (at least) 3 versions of the FairShip repository: 
+    1 The official FairShip on GitHub
+    2 Your fork of FairShip on GitHub
+    3 Your local repository on AFS or your local disk
 
 The repositories 1 and 2 are added as remote to the repository 3. 
 
 To get new code:
-   * fetch it from 1 to 3
-   * push it from 3 to 2
+    * fetch it from 1 to 3
+    * push it from 3 to 2
 
 To contribute new code:
-   * push it from 3 to 2
-   * create a pull request from 2 to 1 
+    * push it from 3 to 2
+    * create a pull request from 2 to 1 
 
----++ Recommendations
+## Recommendations
 
 Please always follow the recommendations below: 
-   * feel free to commit often to your local repository, but do not create pull request for small incremental changes
-   * if you're working on a given topic, always create a branch for it, e.g. pythia_interface. You may commit many times to this branch in your local repository. When you have something solid (at the very least the code must compile) or when somebody needs your code, create a pull request to the official FCCSW repository.
-   * always provide a meaningful commit comment
-   * commit comments should be like as below, so that they show up correctly e.g. when people do =git l= 
-<pre>
-first version of a pythia interface # this line should be a short 1 liner 
+    * feel free to commit often to your local repository, but do not create pull request for small incremental changes
+    * if you're working on a given topic, always create a branch for it, e.g. pythia_interface. You may commit many times to this branch in your local repository. When you have something solid (at the very least the code must compile) or when somebody needs your code, create a pull request to the official FairShip repository.
+    * always provide a meaningful commit comment
+    * commit comments should be like as below, so that they show up correctly e.g. when people do `git l` 
 
-Here, you may write a few more lines if needed
-</pre>
+    first version of a pythia interface # this line should be a short 1 liner 
 
----++ Need help? (in other words you've ended up in a total mess) 
+    Here, you may write a few more lines if needed
+
+## Need help? (in other words you've ended up in a total mess) 
 
 Feel free to drop a mail to fcc-experiments-sw-dev at CERN, and we'll be happy to help you :-) ! 
