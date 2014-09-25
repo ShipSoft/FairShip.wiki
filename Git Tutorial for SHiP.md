@@ -37,8 +37,8 @@ You should be redirected to your own version of the repository, which is at this
 
 Take these git configuration files. 
 
-    cp /afs/cern.ch/user/r/rdm/public/ShipGit/.gitconfig ~
-    cp /afs/cern.ch/user/r/rdm/public/ShipGit/.gitignore_global ~
+    $ cp /afs/cern.ch/user/r/rdm/public/ShipGit/.gitconfig ~
+    $ cp /afs/cern.ch/user/r/rdm/public/ShipGit/.gitignore ~
 
 The first one contains several aliases that make it easier to use Git from the command line, 
 and tells Git about your email address and your GitHub account.
@@ -51,35 +51,34 @@ The second one contains the patterns of the files that you don't want Git to see
 
 ## Getting the code 
 
-### Cloning your core SHiP repository to lxplus or local machine
+### Cloning your FairShip repository to lxplus or local machine
 
-This section explains how to obtain a clone of the SHiP repositories on your local machine. You will work locally with this repository and when ready, you will be able to push commits from this repository to your GitHub repository. 
+This section explains how to obtain a clone of the SHiP repository on your local machine. You will work locally with this repository and when ready, you will be able to push commits from this repository to your GitHub repository. 
 
 *To be done every time you want to set up a new local area, e.g. on your AFS account.* 
 
 Go to a directory of your choice, and type (*replace USER_NAME by your user name*)
 
-    git clone git@github.com:USER_NAME/FCCSW.git FCCSW 
-    cd FCCSW
+    $ git clone git@github.com:USER_NAME/FairShip.git
+    $ cd FairShip
 
 Check that you have files in your working directory: 
 
-    ls
+    $ ls
 
 Print the list of remote repositories, with some additional information:
 
-    git remote -v
-    >
-    origin  git@github.com:cbernet/FCCSW.git (fetch)
-    origin  git@github.com:cbernet/FCCSW.git (push)
+    $ git remote -v
+    origin  git@github.com:USER_NAME/FairShip.git (fetch)
+    origin  git@github.com:USER_NAME/FairShip.git (push)
 
 This printout means that you have one remote repository called `origin` here, which is the GitHub repository you cloned. You can both fetch from (retrieve new commits from) and push to (send new commits to) the origin repository. 
 
 Check the commit history in your newly created local repository
 
-    git l 
+    $ git l
 
-At the top, you should a commit to which two branches are pointing to: 
+At the top, you should see the commit to which two branches are pointing to: 
 
     master
     origin/master
@@ -88,145 +87,132 @@ master is the main local branch, and origin/master is the main branch on the ori
 In both repositories, the HEAD pointer indicates the current branch, and it should be the master branch. 
 The version of the code in your local working directory corresponds to the version of the code from the commit that is pointed to by the HEAD.
 
----+++ Refreshing your version of the code
+### Refreshing your version of the code
 
-When people contribute code to the official FCCSW repository on github (we'll see how to do that below), 
-Your fork on github and your local repositories remain untouched and thus become outdated. This section explains how to update your versions of the FCCSW repository so that you can get the code from other people. 
+When people contribute code to the official FairShip repository on GitHub (we'll see how to do that below), 
+your fork on GitHub and your local repositories remain untouched and thus become outdated. This section explains how to update your versions of the FairShip repository so that you can get the code from other people. 
 
----++++ Adding the official FCCSW repository as a remote
+#### Adding the official FairShip repository as a remote
 
-%T% To be done once for each local area
+*To be done once for each local area.*
 
-Let us add the official FCCSW repository on github as a remote. 
-Go to [[https://github.com/HEP-FCC/FCCSW][the official FCCSW repository on github]]. On the right of the page, clone URLs are provided.
+Let us add the official FairShip repository on GitHub as a remote. 
+Go to [the official FairSHip repository on GitHub](https://github.com/ShipSoft/FairShip.git). On the right of the page, clone URLs are provided.
 Since we just want to get code from there, we will connect to this remote repository using the https protocol.
 Click on HTTPS and copy the URL in the box. Paste it as in the following shell command line:  
-<pre>
-git remote add official https://github.com/HEP-FCC/FCCSW.git
-</pre>
+
+    $ git remote add official https://github.com/ShipSoft/FairShip.git
+
 Check the results:
-<pre>
-git remote -v 
->
-official        https://github.com/HEP-FCC/FCCSW.git (push)
-official        https://github.com/HEP-FCC/FCCSW.git (fetch)
-origin  git@github.com:cbernet/FCCSW.git (fetch)
-origin  git@github.com:cbernet/FCCSW.git (push)
-</pre>
-cbernet is administrator of the official FCCSW repository, which is the reason why he has fetch and push access. 
-If you're not an admin, you should only have fetch access. 
 
----++++ Getting new code from the official FCCSW repository
+    $ git remote -v
+    official        https://github.com/ShipSoft/FairShip.git (push)
+    official        https://github.com/ShipSoft/FairShip.git (fetch)
+    origin  git@github.com:USER_NAME/FairShip.git (fetch)
+    origin  git@github.com:USER_NAME/FairShip.git (push)
 
-The ensemble of git commits in your local repository form a directed acyclic graph.
+#### Getting new code from the official FairShip repository
+
+The ensemble of Git commits in your local repository form a directed acyclic graph.
 That's what geeks say - normal people say a tree. 
 Your HEAD is currently pointing to the master branch that is itself pointing to a given commit. 
 As long as you don't change branch, the code in your working directory doesn't change. 
 
-Now, it could be that the commit tree on the official FCCSW repository has changed. 
-Maybe some branches have grown or new branches have been added. What we want to do now is to get this information in our local tree. 
-To do that, issue the following command (remember that =official= is the name of the official FCCSW repository). 
+Now, it could be that the commit tree on the official FairShip repository has changed. 
+Maybe some branches have grown or new branches have been added. What we want to do now
+is to get this information in our local tree. 
+To do that, issue the following command (remember that `official` is the name of the official FairShip repository). 
 Have no fear, your working directory is not going to change. 
-<pre>
-git fetch official 
-</pre>
-git should tell you what it does. At least, it will add remote brances from the official repository, such as this one: 
-<pre>
- * [new branch]      master     -> official/master
-</pre>
+
+    $ git fetch official 
+
+Git should tell you what it does. At least, it will add remote brances from the official repository, such as this one:
+
+    * [new branch]      master     -> official/master
+
 This means that a "remote branch" has been created in your local repository. 
-This remote branch is called =official/master=, and points to the same commit as the master branch in the official repository. 
+This remote branch is called `official/master`, and points to the same commit as the master branch in the official repository. 
 
 List all branches in your local repository:
-<pre>
-git branch -a 
->
-* master
-  remotes/official/master
-  remotes/origin/HEAD -> origin/master
-  remotes/origin/master
-</pre>
+
+    $ git branch -a
+    * master
+      remotes/official/master
+      remotes/origin/HEAD -> origin/master
+      remotes/origin/master
+
 The star indicates the branch pointed to by the HEAD, that is the current branch.
-Remote branches are listed as well. 
-There are two remote master branches. The first is in the origin repository that was cloned to create the local directory. 
-The other one is in the official repository. These master branches will usuall not point to the same commit. 
-Let's see which commit is indicated by each branch: 
-<pre>
-git branch -a -v
->
-* master                  cbcb843 new section about git in README
-  remotes/official/master 2826522 Merge pull request #2 from clementhelsens/master
-  remotes/origin/HEAD     -> origin/master
-  remotes/origin/master   cbcb843 new section about git in README
-</pre>
-We see that the local master and the origin/master point to the same commit. It should be the case because you just cloned. 
-But the official/master points to another commit (a later one). 
+Remote branches are listed as well.
+There are two remote master branches. The first is in the origin repository that was cloned to create the local directory. The other one is in the official repository. These master branches will usually not point to the same commit. Let's see which commit is indicated by each branch: 
+
+    $ git branch -a -v
+    * master                  ef8f4ac fixed missing field for horizontal connections
+      remotes/official/master efc88cc added weight as data member
+      remotes/origin/HEAD     -> origin/master
+      remotes/origin/master   ef8f4ac fixed missing field for horizontal connections
+
+We see that the local master and the origin/master point to the same commit. It should be the case because you just cloned. But the official/master points to another commit (a later one). 
 
 Let's include the modifications on the official/master to our local master. 
 This is done by merging the official/master branch into the local master. 
 Make sure you are on the master branch. If not, go to this branch:
-<pre>
-git checkout master
-</pre>
+
+    $ git checkout master
+
 Now merge official/master into master:
-<pre>
-git merge official/master
-</pre>
+
+    $ git merge official/master
+
 Check the situation:
-<pre>
-git l
-git branch -a -v
->
-* master                  2826522 [ahead 9] Merge pull request #2 from clementhelsens/master
-  remotes/official/master 2826522 Merge pull request #2 from clementhelsens/master
-  remotes/origin/HEAD     -> origin/master
-  remotes/origin/master   cbcb843 new section about git in README
-</pre>
+
+    $ git l
+    $ git branch -a -v
+    * master                  2826522 [ahead 9] Merge pull request #2 from dyk/master
+      remotes/official/master 2826522 Merge pull request #2 from dyk/master
+      remotes/origin/HEAD     -> origin/master
+      remotes/origin/master   ef8f4ac fixed missing field for horizontal connections
+
 master has moved to official/master and origin/master, your own fork on github, is now late. 
 
 Let's get more information about that: 
-<pre>
-git remote show origin
->
-* remote origin
-  Fetch URL: git@github.com:cbernet/FCCSW.git
-  Push  URL: git@github.com:cbernet/FCCSW.git
-  HEAD branch: master
-  Remote branch:
-    master tracked
-  Local branch configured for 'git pull':
-    master merges with remote master
-  Local ref configured for 'git push':
-    master pushes to master (fast-forwardable)
 
-git remote show official 
->
-* remote official
-  Fetch URL: https://github.com/HEP-FCC/FCCSW.git
-  Push  URL: https://github.com/HEP-FCC/FCCSW.git
-  HEAD branch: master
-  Remote branch:
-    master tracked
-  Local ref configured for 'git push':
-    master pushes to master (up to date)
-</pre>
+    $ git remote show origin
+    * remote origin
+      Fetch URL: git@github.com:ShipSoft/FairShip.git
+      Push  URL: git@github.com:ShipSoft/FairShip.git
+      HEAD branch: master
+      Remote branch:
+        master tracked
+      Local branch configured for 'git pull':
+        master merges with remote master
+      Local ref configured for 'git push':
+        master pushes to master (fast-forwardable)
+
+    $ git remote show official
+    * remote official
+      Fetch URL: https://github.com/HEP-FCC/FCCSW.git
+      Push  URL: https://github.com/HEP-FCC/FCCSW.git
+      HEAD branch: master
+      Remote branch:
+        master tracked
+      Local ref configured for 'git push':
+        master pushes to master (up to date)
 
 We see that our master branch tracks the modifications in the master branch of both remote repositories. 
 The local master is up to date with respect to official/master, meaning these two branches point to the same commit. 
 However, origin/master points to a later commit than the local master. 
 
 To update origin/master, do: 
-<pre>
-git push origin master
-</pre> 
-Check the results: 
-<pre>
-git branch -a -v 
-git remote show origin
--- use the web interface of github to see that origin/master has been updated correctly -- 
-</pre>
 
----++ Contributing code 
+    $ git push origin master
+
+Check the results: 
+
+    $ git branch -a -v 
+    $ git remote show origin
+    -- use the web interface of GitHub to see that origin/master has been updated correctly -- 
+
+## Contributing code 
 #ContributingCode
 
 The FCCSW package contains a test directory for git. In this section, you will add a simple text file to this directory, and contribute this text file to the official FCCSW repository.  
