@@ -11,11 +11,11 @@ If you are not very familiar with Git already and even if you already know CVS o
 [The official repositories for the SHiP software](https://github.com/ShipSoft) are hosted on [GitHub](http://github.com/). 
 The GitHub repositories are just standard Git repositories, GitHub just makes it easier for people to collaborate with Git.
 
-## Getting started with GitHub (skip if you have a GitHub account)
+## Getting started with GitHub
 
-To be done once. 
+### Creating and setting up your GitHub account (skip if you have a GitHub account)
 
-### Creating and setting up your GitHub account
+*To be done once.*
 
 Follow these instructions: [https://github.com/join](https://github.com/join), and be sure to select the free plan. 
 
@@ -31,66 +31,61 @@ Then, you will use GitHub to ask the SHiP software administrators to pull these 
 But first, let us fork the official SHiP software repository FairShip. To do that, sign in your GitHub account and go to [FairShip on GitHub](https://github.com/ShipSoft/FairShip). Then click on the Fork button at the top right of the page. 
 You should be redirected to your own version of the repository, which is at this point identical to the official version of the repository. 
 
----+++ Setting up Git on your AFS account 
+### Setting up Git on your AFS or local account 
 
-%T% To be done once
+*To be done once.*
 
 Take these git configuration files. 
-<pre>
-cp /afs/cern.ch/user/c/cbern/public/GitSetup/.gitconfig ~
-cp /afs/cern.ch/user/c/cbern/public/GitSetup/.gitignore_global ~
-</pre>
-The first one contains several aliases that make it easier to use git from the command line, 
-and tells git about your email address and your github account.
 
-The second one contains the patterns of the files that you don't want git to see. 
+    cp /afs/cern.ch/user/r/rdm/public/ShipGit/.gitconfig ~
+    cp /afs/cern.ch/user/r/rdm/public/ShipGit/.gitignore_global ~
 
-*Check the contents of these files, and make sure to change user names, paths, and email addresses as necessary.*
+The first one contains several aliases that make it easier to use Git from the command line, 
+and tells Git about your email address and your GitHub account.
 
-%T% *In the rest of this tutorial, it is assumed that you are using this git config file.*
+The second one contains the patterns of the files that you don't want Git to see. 
 
----++ Getting the code 
+**Check the contents of these files, and make sure to change user names, paths, and email addresses as necessary.**
 
----+++ Cloning your core FCCSW repository to lxplus
+*In the rest of this tutorial, it is assumed that you are using this Git config file.*
 
-This section explains how to obtain a clone of the FCCSW repository on your local machine. You will work locally with this repository and when ready, 
-you will be able to push commits from this repository to your github repository. 
+## Getting the code 
 
-%T% To be done every time you want to set up a new local area, e.g. on your AFS account. 
+### Cloning your core SHiP repository to lxplus or local machine
+
+This section explains how to obtain a clone of the SHiP repositories on your local machine. You will work locally with this repository and when ready, you will be able to push commits from this repository to your GitHub repository. 
+
+*To be done every time you want to set up a new local area, e.g. on your AFS account.* 
 
 Go to a directory of your choice, and type (*replace USER_NAME by your user name*)
-<pre>
-git clone git@github.com:USER_NAME/FCCSW.git FCCSW 
-cd FCCSW
-</pre>
+
+    git clone git@github.com:USER_NAME/FCCSW.git FCCSW 
+    cd FCCSW
 
 Check that you have files in your working directory: 
-<pre>
-ls
-</pre>
+
+    ls
 
 Print the list of remote repositories, with some additional information:
-<pre>
-git remote -v
->
-origin  git@github.com:cbernet/FCCSW.git (fetch)
-origin  git@github.com:cbernet/FCCSW.git (push)
-</pre>
-This printout means that you have one remote repository called =origin= here, which is the github repository you cloned.
-You can both fetch from (retrieve new commits from) and push to (send new commits to) the origin repository. 
+
+    git remote -v
+    >
+    origin  git@github.com:cbernet/FCCSW.git (fetch)
+    origin  git@github.com:cbernet/FCCSW.git (push)
+
+This printout means that you have one remote repository called `origin` here, which is the GitHub repository you cloned. You can both fetch from (retrieve new commits from) and push to (send new commits to) the origin repository. 
 
 Check the commit history in your newly created local repository
-<pre>
-git l 
-</pre>
+
+    git l 
 
 At the top, you should a commit to which two branches are pointing to: 
-<pre>
-master
-origin/master
-</pre> 
+
+    master
+    origin/master
+ 
 master is the main local branch, and origin/master is the main branch on the origin repository. 
-In both repositories, The HEAD pointer indicates the current branch, and it should be the master branch. 
+In both repositories, the HEAD pointer indicates the current branch, and it should be the master branch. 
 The version of the code in your local working directory corresponds to the version of the code from the commit that is pointed to by the HEAD.
 
 ---+++ Refreshing your version of the code
