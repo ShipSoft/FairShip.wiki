@@ -261,22 +261,22 @@ The repositories 1 and 2 are added as remote to the repository 3.
 
 To get new code:
 
-    * fetch it from 1 to 3
-    * push it from 3 to 2
+* fetch it from 1 to 3
+* push it from 3 to 2
 
 To contribute new code:
 
-    * push it from 3 to 2
-    * create a pull request from 2 to 1 
+* push it from 3 to 2
+* create a pull request from 2 to 1 
 
 ## Recommendations
 
 Please always follow the recommendations below:
 
-    * feel free to commit often to your local repository, but do not create pull request for small incremental changes
-    * if you're working on a given topic, always create a branch for it, e.g. pythia_interface. You may commit many times to this branch in your local repository. When you have something solid (at the very least the code must compile) or when somebody needs your code, create a pull request to the official FairShip repository.
-    * always provide a meaningful commit comment
-    * commit comments should be like as below, so that they show up correctly e.g. when people do `git l`:
+* feel free to commit often to your local repository, but do not create pull request for small incremental changes
+* if you're working on a given topic, always create a branch for it, e.g. pythia_interface. You may commit many times to this branch in your local repository. When you have something solid (at the very least the code must compile) or when somebody needs your code, create a pull request to the official FairShip repository.
+* always provide a meaningful commit comment
+* commit comments should be like as below, so that they show up correctly e.g. when people do `git l`:
 
     first version of a pythia interface # this line should be a short 1 liner
 
@@ -284,4 +284,4 @@ Please always follow the recommendations below:
 
 ## Need help? (in other words you've ended up in a total mess) 
 
-Feel free to drop a mail to fcc-experiments-sw-dev at CERN, and we'll be happy to help you :-) !
+Feel free to drop a mail to ship-software at CERN, and we'll be happy to help you :-) !
