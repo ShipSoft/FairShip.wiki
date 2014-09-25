@@ -251,7 +251,8 @@ Congratulations!
 
 ### Our code development workflow
 
-You will be using (at least) 3 versions of the FairShip repository:  
+You will be using (at least) 3 versions of the FairShip repository:
+
 1. The official FairShip on GitHub
 2. Your fork of FairShip on GitHub
 3. Your local repository on AFS or your local disk
