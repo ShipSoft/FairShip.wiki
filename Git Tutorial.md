@@ -1,4 +1,4 @@
-# Git Tutorial for SHiP software
+# Git Tutorial for SHiP Software
 
 ## Overview 
 
@@ -12,27 +12,27 @@ It is very different from other VCSs, and it is by far the best one.
 
 If you are not very familiar with Git already and even if you already know CVS or Subversion, we strongly suggest you to follow [this tutorial](http://www.sbf5.com/~cduan/technical/git/). 
 
-[[https://github.com/HEP-FCC][The official repositories for the FCC software]] are hosted on [[https://github.com][github]]. 
-The github repositories are just standard Git repositories. github just makes it easier for people to collaborate with Git. 
+[The official repositories for the SHiP software](https://github.com/ShipSoft) are hosted on [GitHub](http://github.com/). 
+The GitHub repositories are just standard Git repositories, GitHub just makes it easier for people to collaborate with Git.
 
----++ Getting started with github (skip if you have a github account)
+## Getting started with GitHub (skip if you have a GitHub account)
 
-%T% To be done once. 
+To be done once. 
 
----+++ Creating and setting up your github account
+### Creating and setting up your GitHub account
 
-Follow these instructions: https://github.com/join, and be sure to select the free plan. 
+Follow these instructions: [https://github.com/join](https://github.com/join), and be sure to select the free plan. 
 
-Then, [[https://help.github.com/articles/generating-ssh-keys][upload your ssh key to github]], so that github can identify you when you push some modifications 
+Then, [upload your ssh key to GitHub](https://help.github.com/articles/generating-ssh-keys), so that GitHub can identify you when you push some modifications.
 
----+++ Cloning the official FCC software repository on GitHub
+### Cloning the official SHiP software repository on GitHub
 
-You won't be allowed to "push" your modifications to [[https://github.com/HEP-FCC][The official repositories for the FCC software]].
-Still, you will want to contribute code at some point. The solution is to clone (we say "fork") the official repository on your github account, 
-so that you have your own version of the repository hosted on github. You will then push modifications from your local machine to your fork on github. 
-Then, you will use github to ask the FCC software administrators to pull these modifications from your fork. A tutorial showing how to do this is provided [[#ContributingCode][here]].
+You won't be allowed to "push" your modifications to [the official repositories for the SHiP software](https://github.com/ShipSoft).
+Still, you will want to contribute code at some point. The solution is to clone (we say "fork") the official repository on your GitHub account, 
+so that you have your own version of the repository hosted on GitHub. You will then push modifications from your local machine to your fork on GitHub.
+Then, you will use GitHub to ask the SHiP software administrators to pull these modifications from your fork. A tutorial showing how to do this is provided [[here|ContributingCode]].
 
-But first, let us fork the official core FCC software repository. To do that, sign in your github account and go to [[https://github.com/HEP-FCC/FCCSW][FCCSW on github]]. Then click on the Fork button at the top right of the page. 
+But first, let us fork the official SHiP software repository FairShip. To do that, sign in your GitHub account and go to [FairShip on GitHub](https://github.com/ShipSoft/FairShip). Then click on the Fork button at the top right of the page. 
 You should be redirected to your own version of the repository, which is at this point identical to the official version of the repository. 
 
 ---+++ Setting up Git on your AFS account 
@@ -309,4 +309,3 @@ Here, you may write a few more lines if needed
 ---++ Need help? (in other words you've ended up in a total mess) 
 
 Feel free to drop a mail to fcc-experiments-sw-dev at CERN, and we'll be happy to help you :-) ! 
-
