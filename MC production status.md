@@ -3,6 +3,9 @@
 Please, place requests below
 (in arbitrary form for the moment)
 
-| Owner   | Status | Amount | Description 
-----------|--------|--------|------------------------------
-| anaderi |  RUN   |  10^8  |   g4Ex_gap.py
+Owner   | Command     | args        | Started    | Finished 
+:------ | ------------|------------ | ----------:|:----:
+anaderi | g4Ex_gap.py | -n 1000000  | 2014-09-04 | 2014-09-15
+anaderi | g4Ex_gap.py | -n 1000000 --ecut 5 |  | 
+
+
