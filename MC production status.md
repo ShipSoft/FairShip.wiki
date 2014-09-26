@@ -3,9 +3,9 @@
 Please, place requests below
 (in arbitrary form for the moment)
 
-Owner   | Command     | args        | Started    | Finished 
-:------ | ------------|------------ | ----------:|:----:
-anaderi | g4Ex_gap.py | -n 1000000  | 2014-09-04 | 2014-09-15
-anaderi | g4Ex_gap.py | -n 1000000 --ecut 5 |  | 
+Owner   | Command     | args        | Started    | Finished | ResultFile
+:------ | ------------|------------ | ----------:|:----:|:----:
+anaderi | g4Ex_gap.py | -n 1000000  | 2014-09-04 | 2014-09-15 | /afs/cern.ch/ship/sw/ShipSoft/data/result_100.root
+anaderi | g4Ex_gap.py | -n 1000000 --ecut 5 |  |  | 
 
 
