@@ -1,3 +1,22 @@
+Table of Contents
+=================
+  * [A Git primer (skip if you're a Git guru)](#a-git-primer-skip-if-youre-a-git-guru)
+  * [Getting started with GitHub](#getting-started-with-github)
+   * [Creating and setting up your GitHub account (skip if you have a GitHub account)](#creating-and-setting-up-your-github-account-skip-if-you-have-a-github-account)
+   * [Cloning the official SHiP software repository on GitHub](#cloning-the-official-ship-software-repository-on-github)
+   * [Setting up Git on your AFS or local account](#setting-up-git-on-your-afs-or-local-account)
+  * [Getting the code](#getting-the-code)
+   * [Cloning your FairShip repository to lxplus or local machine](#cloning-your-fairship-repository-to-lxplus-or-local-machine)
+   * [Refreshing your version of the code](#refreshing-your-version-of-the-code)
+    * [Adding the official FairShip repository as a remote](#adding-the-official-fairship-repository-as-a-remote)
+    * [Getting new code from the official FairShip repository](#getting-new-code-from-the-official-fairship-repository)
+  * [Contributing code](#contributing-code)
+  * [Summary](#summary)
+   * [Our code development workflow](#our-code-development-workflow)
+  * [Recommendations](#recommendations)
+  * [Need help?](#need-help)
+  * [Acknowledgement](#acknowledgement)
+
 This page should allow new Git users to get started with the SHiP software, 
 and describes the workflow for accessing and contributing SHiP code. 
 
@@ -26,7 +45,7 @@ Then, [upload your ssh key to GitHub](https://help.github.com/articles/generatin
 You won't be allowed to "push" your modifications to [the official repositories for the SHiP software](https://github.com/ShipSoft).
 Still, you will want to contribute code at some point. The solution is to clone (we say "fork") the official repository on your GitHub account, 
 so that you have your own version of the repository hosted on GitHub. You will then push modifications from your local machine to your fork on GitHub.
-Then, you will use GitHub to ask the SHiP software administrators to pull these modifications from your fork. A tutorial showing how to do this is provided [[here|Git-Tutorial-for-SHiP#contributing-code]].
+Then, you will use GitHub to ask the SHiP software administrators to pull these modifications from your fork. A tutorial showing how to do this is provided [here](#contributing-code).
 
 But first, let us fork the official SHiP software repository FairShip. To do that, sign in your GitHub account and go to [FairShip on GitHub](https://github.com/ShipSoft/FairShip). Then click on the Fork button at the top right of the page. 
 You should be redirected to your own version of the repository, which is at this point identical to the official version of the repository. 
