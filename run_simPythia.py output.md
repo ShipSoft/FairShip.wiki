@@ -40,9 +40,6 @@ Br   13 :vetoPoint : Int_t cbmroot.veto.vetoPoint_
 Br   14 :vetoPoint.fUniqueID : UInt_t fUniqueID[cbmroot.veto.vetoPoint_]      
 Br   15 :vetoPoint.fBits : UInt_t fBits[cbmroot.veto.vetoPoint_]        
 Br   16 :vetoPoint.fLinks : set<FairLink> fLinks[cbmroot.veto.vetoPoint_]     
-Br   17 :vetoPoint.fPersistanceCheck : Bool_t fPersistanceCheck[cbmroot.veto.vetoPoint_]          
-Br   18 :vetoPoint.fVerbose : Int_t fVerbose[cbmroot.veto.vetoPoint_]     
-Br   19 :vetoPoint.fDefaultType : Int_t DefaultType[cbmroot.veto.vetoPoint_]      
 Br   20 :vetoPoint.fTrackID : Int_t fTrackID[cbmroot.veto.vetoPoint_]      
 Br   21 :vetoPoint.fEventId : UInt_t fEventId[cbmroot.veto.vetoPoint_]      
 Br   22 :vetoPoint.fPx : Double32_t fPx[cbmroot.veto.vetoPoint_]          
@@ -60,9 +57,6 @@ Br   32 :ecalPoint : Int_t cbmroot.ecal.ecalPoint_
 Br   33 :ecalPoint.fUniqueID : UInt_t fUniqueID[cbmroot.ecal.ecalPoint_]      
 Br   34 :ecalPoint.fBits : UInt_t fBits[cbmroot.ecal.ecalPoint_]       
 Br   35 :ecalPoint.fLinks : set<FairLink> fLinks[cbmroot.ecal.ecalPoint_]       
-Br   36 :ecalPoint.fPersistanceCheck : Bool_t fPersistanceCheck[cbmroot.ecal.ecalPoint_]       
-Br   37 :ecalPoint.fVerbose : Int_t fVerbose[cbmroot.ecal.ecalPoint_]      
-Br   38 :ecalPoint.fDefaultType : Int_t fDefaultType[cbmroot.ecal.ecalPoint_]        
 Br   39 :ecalPoint.fTrackID : Int_t fTrackID[cbmroot.ecal.ecalPoint_]       
 Br   40 :ecalPoint.fEventId : UInt_t fEventId[cbmroot.ecal.ecalPoint_]     
 Br   41 :ecalPoint.fPx : Double32_t fPx[cbmroot.ecal.ecalPoint_]      
@@ -79,10 +73,7 @@ Br   50 :ecalPoint.fZ : Double32_t fZ[cbmroot.ecal.ecalPoint_]
 Br   51 :muonPoint : Int_t cbmroot.muon.muonPoint_                            
 Br   52 :muonPoint.fUniqueID : UInt_t fUniqueID[cbmroot.muon.muonPoint_]       
 Br   53 :muonPoint.fBits : UInt_t fBits[cbmroot.muon.muonPoint_]         
-Br   54 :muonPoint.fLinks : set<FairLink> fLinks[cbmroot.muon.muonPoint_]       
-Br   55 :muonPoint.fPersistanceCheck : Bool_t fPersistanceCheck[cbmroot.muon.muonPoint_]                 
-Br   56 :muonPoint.fVerbose : Int_t fVerbose[cbmroot.muon.muonPoint_]     
-Br   57 :muonPoint.fDefaultType : Int_t fDefaultType[cbmroot.muon.muonPoint_]                   
+Br   54 :muonPoint.fLinks : set<FairLink> fLinks[cbmroot.muon.muonPoint_]               
 Br   58 :muonPoint.fTrackID : Int_t fTrackID[cbmroot.muon.muonPoint_]      
 Br   59 :muonPoint.fEventId : UInt_t fEventId[cbmroot.muon.muonPoint_]      
 Br   60 :muonPoint.fPx : Double32_t fPx[cbmroot.muon.muonPoint_]           
@@ -140,10 +131,7 @@ Basically MC information, Geo information (not clear yet, I guess for eventDispl
 a) number of particles that hit the component during that event    
 b) UniqueID (no idea, seems to be set to 0)    
 c) Bits (no idea, all the same value, so maybe memory usage per event?)    
-d) Links (no idea)    
-e) PersistanceCheck (no idea, seems to be set to 1)                                      
-f) Verbose (no idea, seems to be set to 0)     
-g) DefaultType (no idea, seems to be set to 0)          
+d) Links (no idea)       
 h) TrackID (link to MC truth info, this is only stored if particles have energy above cut (100MeV), otherwise -2)     
 i) EventId (no idea, seems to be set to 0)        
 j,k,l) Px, Py, Pz: momentum component when detector is hit [GeV]    
