@@ -22,74 +22,74 @@ I only see the sense in the TTree, consisting of a long list of Branches<br />
 <br />
 TTree cbmsim BranchList<br />
 ******************************************************************************
-MCTrack   : Int_t cbmroot.Stack.MCTrack_          
-MCTrack.fUniqueID : UInt_t fUniqueID[cbmroot.Stack.MCTrack_]    
-MCTrack.fBits : UInt_t fBits[cbmroot.Stack.MCTrack_]       
-MCTrack.fPdgCode : Int_t fPdgCode[cbmroot.Stack.MCTrack_]      
-MCTrack.fMotherId : Int_t fMotherId[cbmroot.Stack.MCTrack_]      
-MCTrack.fPx : Double32_t fPx[cbmroot.Stack.MCTrack_]             
-MCTrack.fPy : Double32_t fPy[cbmroot.Stack.MCTrack_]             
-MCTrack.fPz : Double32_t fPz[cbmroot.Stack.MCTrack_]             
-MCTrack.fStartX : Double32_t fStartX[cbmroot.Stack.MCTrack_]     
-MCTrack.fStartY : Double32_t fStartY[cbmroot.Stack.MCTrack_]      
-MCTrack.fStartZ : Double32_t fStartZ[cbmroot.Stack.MCTrack_]       
-MCTrack.fStartT : Double32_t fStartT[cbmroot.Stack.MCTrack_]      
-MCTrack.fNPoints : Int_t fNPoints[cbmroot.Stack.MCTrack_]       
+MCTrack: Int_t cbmroot.Stack.MCTrack_          
+MCTrack.fUniqueID: UInt_t fUniqueID[cbmroot.Stack.MCTrack_]    
+MCTrack.fBits: UInt_t fBits[cbmroot.Stack.MCTrack_]       
+MCTrack.fPdgCode: Int_t fPdgCode[cbmroot.Stack.MCTrack_]      
+MCTrack.fMotherId: Int_t fMotherId[cbmroot.Stack.MCTrack_]      
+MCTrack.fPx: Double32_t fPx[cbmroot.Stack.MCTrack_]             
+MCTrack.fPy: Double32_t fPy[cbmroot.Stack.MCTrack_]             
+MCTrack.fPz: Double32_t fPz[cbmroot.Stack.MCTrack_]             
+MCTrack.fStartX: Double32_t fStartX[cbmroot.Stack.MCTrack_]     
+MCTrack.fStartY: Double32_t fStartY[cbmroot.Stack.MCTrack_]      
+MCTrack.fStartZ: Double32_t fStartZ[cbmroot.Stack.MCTrack_]       
+MCTrack.fStartT: Double32_t fStartT[cbmroot.Stack.MCTrack_]      
+MCTrack.fNPoints: Int_t fNPoints[cbmroot.Stack.MCTrack_]       
 <br />
-XXX as vetoPoint, EcalPoint, EcalPointLite, MounPoint:
+XXX as vetoPoint, EcalPoint, EcalPointLite, MounPoint:<br/>
 XXX: Int_t cbmroot.veto.vetoPoint_                    
-XXX.fUniqueID : UInt_t fUniqueID[cbmroot.veto.vetoPoint_]      
-XXX.fBits : UInt_t fBits[cbmroot.veto.vetoPoint_]        
-XXX.fLinks : set<FairLink> fLinks[cbmroot.veto.vetoPoint_]     
-XXX.fTrackID : Int_t fTrackID[cbmroot.veto.vetoPoint_]      
-XXX.fEventId : UInt_t fEventId[cbmroot.veto.vetoPoint_]      
-XXX.fPx : Double32_t fPx[cbmroot.veto.vetoPoint_]          
-XXX.fPy : Double32_t fPy[cbmroot.veto.vetoPoint_]        
-XXX.fPz : Double32_t fPz[cbmroot.veto.vetoPoint_]        
-XXX.fTime : Double32_t fTime[cbmroot.veto.vetoPoint_]      
-XXX.fLength : Double32_t fLength[cbmroot.veto.vetoPoint_]     
-XXX.fELoss : Double32_t fELoss[cbmroot.veto.vetoPoint_]      
-XXX.fDetectorID : Int_t fDetectorID[cbmroot.veto.vetoPoint_]     
-XXX.fX : Double32_t fX[cbmroot.veto.vetoPoint_]            
-XXX.fY : Double32_t fY[cbmroot.veto.vetoPoint_]            
-XXX.fZ : Double32_t fZ[cbmroot.veto.vetoPoint_]      
+XXX.fUniqueID: UInt_t fUniqueID[cbmroot.veto.vetoPoint_]      
+XXX.fBits: UInt_t fBits[cbmroot.veto.vetoPoint_]        
+XXX.fLinks: set<FairLink> fLinks[cbmroot.veto.vetoPoint_]     
+XXX.fTrackID: Int_t fTrackID[cbmroot.veto.vetoPoint_]      
+XXX.fEventId: UInt_t fEventId[cbmroot.veto.vetoPoint_]      
+XXX.fPx: Double32_t fPx[cbmroot.veto.vetoPoint_]          
+XXX.fPy: Double32_t fPy[cbmroot.veto.vetoPoint_]        
+XXX.fPz: Double32_t fPz[cbmroot.veto.vetoPoint_]        
+XXX.fTime: Double32_t fTime[cbmroot.veto.vetoPoint_]      
+XXX.fLength: Double32_t fLength[cbmroot.veto.vetoPoint_]     
+XXX.fELoss: Double32_t fELoss[cbmroot.veto.vetoPoint_]      
+XXX.fDetectorID: Int_t fDetectorID[cbmroot.veto.vetoPoint_]     
+XXX.fX: Double32_t fX[cbmroot.veto.vetoPoint_]            
+XXX.fY: Double32_t fY[cbmroot.veto.vetoPoint_]            
+XXX.fZ: Double32_t fZ[cbmroot.veto.vetoPoint_]      
 <br /> 
-MCEventHeader. : cbmroot.Event.MCEventHeader.                        
-MCEventHeader.TNamed.fUniqueID : UInt_t cbmroot.Event.MCEventHeader.TNamed.fUniqueID                 
-MCEventHeader.TNamed.fBits : UInt_t cbmroot.Event.MCEventHeader.TNamed.fBits                 
-MCEventHeader.TNamed.fName : TString cbmroot.Event.MCEventHeader.TNamed.fName             
-MCEventHeader.TNamed.fTitle : TString cbmroot.Event.MCEventHeader.TNamed.fTitle               
-MCEventHeader.fRunId : UInt_t cbmroot.Event.MCEventHeader.fRunId     
-MCEventHeader.fEventId : UInt_t cbmroot.Event.MCEventHeader.fEventId                       
-MCEventHeader.fX : Double32_t cbmroot.Event.MCEventHeader.fX       
-MCEventHeader.fY : Double32_t cbmroot.Event.MCEventHeader.fY      
-MCEventHeader.fZ : Double32_t cbmroot.Event.MCEventHeader.fZ     
-MCEventHeader.fT : Double32_t cbmroot.Event.MCEventHeader.fT      
-MCEventHeader.fB : Double32_t cbmroot.Event.MCEventHeader.fB     
-MCEventHeader.fNPrim : Int_t cbmroot.Event.MCEventHeader.fNPrim     
-MCEventHeader.fIsSet : Bool_t cbmroot.Event.MCEventHeader.fIsSet      
-MCEventHeader.fRotX : Double32_t cbmroot.Event.MCEventHeader.fRotX     
-MCEventHeader.fRotY : Double32_t cbmroot.Event.MCEventHeader.fRotY     
-MCEventHeader.fRotZ : Double32_t cbmroot.Event.MCEventHeader.fRotZ     
+MCEventHeader.: cbmroot.Event.MCEventHeader.                        
+MCEventHeader.TNamed.fUniqueID: UInt_t cbmroot.Event.MCEventHeader.TNamed.fUniqueID                 
+MCEventHeader.TNamed.fBits: UInt_t cbmroot.Event.MCEventHeader.TNamed.fBits                 
+MCEventHeader.TNamed.fName: TString cbmroot.Event.MCEventHeader.TNamed.fName             
+MCEventHeader.TNamed.fTitle: TString cbmroot.Event.MCEventHeader.TNamed.fTitle               
+MCEventHeader.fRunId: UInt_t cbmroot.Event.MCEventHeader.fRunId     
+MCEventHeader.fEventId: UInt_t cbmroot.Event.MCEventHeader.fEventId                       
+MCEventHeader.fX: Double32_t cbmroot.Event.MCEventHeader.fX       
+MCEventHeader.fY: Double32_t cbmroot.Event.MCEventHeader.fY      
+MCEventHeader.fZ: Double32_t cbmroot.Event.MCEventHeader.fZ     
+MCEventHeader.fT: Double32_t cbmroot.Event.MCEventHeader.fT      
+MCEventHeader.fB: Double32_t cbmroot.Event.MCEventHeader.fB     
+MCEventHeader.fNPrim: Int_t cbmroot.Event.MCEventHeader.fNPrim     
+MCEventHeader.fIsSet: Bool_t cbmroot.Event.MCEventHeader.fIsSet      
+MCEventHeader.fRotX: Double32_t cbmroot.Event.MCEventHeader.fRotX     
+MCEventHeader.fRotY: Double32_t cbmroot.Event.MCEventHeader.fRotY     
+MCEventHeader.fRotZ: Double32_t cbmroot.Event.MCEventHeader.fRotZ     
 <br />
-GeoTracks : Int_t cbmroot.MCGeoTrack.GeoTracks_                       
-GeoTracks.fUniqueID : UInt_t fUniqueID[cbmroot.MCGeoTrack.GeoTracks_]                      
-GeoTracks.fBits : UInt_t fBits[cbmroot.MCGeoTrack.GeoTracks_]      
-GeoTracks.fGeoAtt : UInt_t fGeoAtt[cbmroot.MCGeoTrack.GeoTracks_]       
-GeoTracks.fLineColor : Short_t fLineColor[cbmroot.MCGeoTrack.GeoTracks_]                  
-GeoTracks.fLineStyle : Short_t fLineStyle[cbmroot.MCGeoTrack.GeoTracks_]             
-GeoTracks.fLineWidth : Short_t fLineWidth[cbmroot.MCGeoTrack.GeoTracks_]               
-GeoTracks.fMarkerColor : Short_t fMarkerColor[cbmroot.MCGeoTrack.GeoTracks_]             
-GeoTracks.fMarkerStyle : Short_t fMarkerStyle[cbmroot.MCGeoTrack.GeoTracks_]        
-GeoTracks.fMarkerSize : Float_t fMarkerSize[cbmroot.MCGeoTrack.GeoTracks_]            
-GeoTracks.fPDG : Int_t fPDG[cbmroot.MCGeoTrack.GeoTracks_]     
-GeoTracks.fId : Int_t fId[cbmroot.MCGeoTrack.GeoTracks_]     
-GeoTracks.fParent : TVirtualGeoTrack* fParent[cbmroot.MCGeoTrack.GeoTracks_]          
-GeoTracks.fParticle : TObject* fParticle[cbmroot.MCGeoTrack.GeoTracks_]               
-GeoTracks.fTracks : TObjArray* fTracks[cbmroot.MCGeoTrack.GeoTracks_]             
-GeoTracks.fPointsSize : Int_t fPointsSize[cbmroot.MCGeoTrack.GeoTracks_]      
-GeoTracks.fNpoints : Int_t fNpoints[cbmroot.MCGeoTrack.GeoTracks_]     
-GeoTracks.fPoints : Double_t fPoints[cbmroot.MCGeoTrack.GeoTracks_]      
+GeoTracks: Int_t cbmroot.MCGeoTrack.GeoTracks_                       
+GeoTracks.fUniqueID: UInt_t fUniqueID[cbmroot.MCGeoTrack.GeoTracks_]                      
+GeoTracks.fBits: UInt_t fBits[cbmroot.MCGeoTrack.GeoTracks_]      
+GeoTracks.fGeoAtt: UInt_t fGeoAtt[cbmroot.MCGeoTrack.GeoTracks_]       
+GeoTracks.fLineColor: Short_t fLineColor[cbmroot.MCGeoTrack.GeoTracks_]                  
+GeoTracks.fLineStyle: Short_t fLineStyle[cbmroot.MCGeoTrack.GeoTracks_]             
+GeoTracks.fLineWidth: Short_t fLineWidth[cbmroot.MCGeoTrack.GeoTracks_]               
+GeoTracks.fMarkerColor: Short_t fMarkerColor[cbmroot.MCGeoTrack.GeoTracks_]             
+GeoTracks.fMarkerStyle: Short_t fMarkerStyle[cbmroot.MCGeoTrack.GeoTracks_]        
+GeoTracks.fMarkerSize: Float_t fMarkerSize[cbmroot.MCGeoTrack.GeoTracks_]            
+GeoTracks.fPDG: Int_t fPDG[cbmroot.MCGeoTrack.GeoTracks_]     
+GeoTracks.fId: Int_t fId[cbmroot.MCGeoTrack.GeoTracks_]     
+GeoTracks.fParent: TVirtualGeoTrack* fParent[cbmroot.MCGeoTrack.GeoTracks_]          
+GeoTracks.fParticle: TObject* fParticle[cbmroot.MCGeoTrack.GeoTracks_]               
+GeoTracks.fTracks: TObjArray* fTracks[cbmroot.MCGeoTrack.GeoTracks_]             
+GeoTracks.fPointsSize: Int_t fPointsSize[cbmroot.MCGeoTrack.GeoTracks_]      
+GeoTracks.fNpoints: Int_t fNpoints[cbmroot.MCGeoTrack.GeoTracks_]     
+GeoTracks.fPoints: Double_t fPoints[cbmroot.MCGeoTrack.GeoTracks_]      
 ***************************************************************************** 
 <br />
 Basically MC information, Geo information (not clear yet, I guess for eventDisplay, colors and stuff), MCEventHeader (not clear yet) and numerous variables for each detector component defined in the .../ShipSoft/FairShip directory. Most of these are arrays in which each entry represents a particle hit. The Tree entries represent one MC event each.<br />
