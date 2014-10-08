@@ -108,7 +108,7 @@ o) ELoss : enegry deposit in detector component [GeV]
 p) DetectorID    
 q,r,s) X,Y,Z : point where detector is hit    
 <br />
-The only meaningful variables in EcalPointLite are TrackID, DetID, ELoss, Time. Since the implemented ECAL is broken up into many cells, information on particle momenta and ECAL entrance coordinates is stored in EcalPoint instead in order to minimize the amount of output data. The Eloss variable in EcalPoint gives the particle's energy instead of its energy loss, which is stored in EcalPointLite for each cell. 
+The only meaningful variables in EcalPointLite are TrackID, DetID, ELoss, Time. Since the implemented ECAL is broken up into many cells, information on particle momenta and ECAL entrance coordinates is stored in EcalPoint instead in order to minimize the amount of output data. The Eloss variable in EcalPoint gives the particle's energy instead of its energy loss, which is stored in EcalPointLite for each cell. </br>
 <br />
 For now the basic detector as in the figure below is implemented:    
 Z axis along beam axis    
