@@ -124,15 +124,17 @@ To destroy VM completely, run VirtualBox and remove FairShip_... machine or use 
 
 
 ## Troubleshooting
-if you see output like this upon start:
+
+**Problem 1.** if you see output like this upon VM start:
 
     Stderr: Unable to find image 'anaderi/ocean:latest' locally
     Pulling repository anaderi/ocean
     2014/07/07 17:04:35 Get https://cdn-registry-1.docker.io/v1/repositories/anaderi/ocean/tags: dial tcp 107.22.52.107:443: connection timed out
     
-    Stdout:
-    
-just re-run 
-    `vm/start.sh`
+**Solution:** it means, you have connectivity troubles with docker registry, run `vm/start.sh` later
 
-NB: not always helps. To be investigated.
+**Problem 2.** as you run `vm/run.sh` (or `vm/vnc_server.sh`), and get the output like
+
+    2014/10/08 18:00:52 Error response from daemon: Cannot start container 583dabcfea1eaf476939831da86454813287476d3c0172e62d43b8a64b8a9603: lstat /vagrant: stale NFS file handle
+
+**Solution:** It means that clock of Docker proxy VM has creeped a little bit. Can be cured by restarting proxy container: `vm/halt.sh && vm/start.sh` 
