@@ -122,5 +122,5 @@ T = 0 -> decay of sterile neutrino N
 (The following changed slightly since I started writing this: )
 The 'vetoPoint' Branches contain the veto and all 4 tracking chambers (Z = -2390, 1510, 1710, 2150, 2370, Detector ID 16-19, 23-26, 29-32, 35-38, 41-44) with width of 20 each. Each of these areas consists of 4 layers, so a particle going through on all will leave 20 entries in the vetoPoint branches; <br />
 'muonPoint' (green in figure) (Z between 2480 and 2520, DetectorID 45); <br />
-'ecalPoint' (magenta in figure) (Z between 2400 and 2480, DetectorID 46);<br />
+'ecalPoint' (magenta in figure) (Z between 2400 and 2480, DetectorID 46);<br /><br/>
 Watch out for changing DetectorIDs when changing the detector setup. When implementing new components (or similar) this might influence the allocation of DetID. 
