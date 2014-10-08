@@ -72,21 +72,21 @@ output should look like this:
     Real time  47.9719479084  s, CPU time  38.64 s
 ## Running simulation & event display
 
-to run simulation suitable for EventDisplay, you have to:
+to run simulation suitable for EventDisplay, you have to generate ntuple:
 
     ./vm/run.sh 'cd build; . ./config.sh; macro/run_simScript.py --Pythia8 --display'
 
-to run EventDisplay:
+then 1) run VNC server:
 
     vm/vnc_server.sh
 
-run VNC Viewer (e.g. [RealVNC](http://www.realvnc.com/download/)) to open vnc://localhost:6900 (MAC) or  vnc://localhost:5900 (Linux), right click, Xterm
+and 2) run VNC Viewer (e.g. [RealVNC](http://www.realvnc.com/download/)) and connect to `localhost:6900` (MAC) or vnc://localhost:5900 (Linux), wait till a VNC draws black screen, double click on it, select Xterm, and inside new Xterm window type:
 
     cd build
     . config.sh
     python -i macro/eventDisplay.py --Pythia8
 
-after you've finished, close VNC client and stop VNC server by ^C.
+this will open EventDisplay. After you've finished, close VNC client and stop VNC server by `^C`.
 
 ## Test
 
