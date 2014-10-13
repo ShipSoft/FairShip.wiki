@@ -139,5 +139,6 @@ To destroy VM completely, run VirtualBox and remove FairShip_... machine or use 
 
 **Solution:** It means that clock of Docker proxy VM has creeped a little bit. Can be cured by restarting proxy container: `vm/halt.sh && vm/start.sh` 
 
-** Problem 3.**: under Linux I cannot connect to VNC server after running vm/vncserver.sh.
-** Solution:** you have to disable SELinux (edit `/etc/selinux/config`, update it `SELINUX=disabled`) and reboot
+**Problem 3.**: under Linux I cannot connect to VNC server after running vm/vncserver.sh.
+
+**Solution:** you have to disable SELinux (edit `/etc/selinux/config`, update it `SELINUX=disabled`) and reboot
