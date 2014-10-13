@@ -138,3 +138,6 @@ To destroy VM completely, run VirtualBox and remove FairShip_... machine or use 
     2014/10/08 18:00:52 Error response from daemon: Cannot start container 583dabcfea1eaf476939831da86454813287476d3c0172e62d43b8a64b8a9603: lstat /vagrant: stale NFS file handle
 
 **Solution:** It means that clock of Docker proxy VM has creeped a little bit. Can be cured by restarting proxy container: `vm/halt.sh && vm/start.sh` 
+
+** Problem 3.**: under Linux I cannot connect to VNC server after running vm/vncserver.sh.
+** Solution:** you have to disable SELinux (edit `/etc/selinux/config`, update it `SELINUX=disabled`) and reboot
