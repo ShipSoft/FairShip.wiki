@@ -3,8 +3,8 @@ This method should solve 'nfs: stale filehandle' problem
 
   1. remove old docker (check version by running `docker version`)
   1. install Docker 1.3+ (http://docs.docker.com/installation/mac/)
-  1. make sure it you have correct docker client in path (run `docker version` to make sure version is 1.3+)
-  1. make sure you have up to date version of VM proxy: `boot2docker upgrade`
+  1. make sure you have correct docker client in path (run `docker version` to make sure version is 1.3+)
+  1. make sure you have up to date version of VM proxy (run `boot2docker upgrade`)
 
 ## Init VM proxy:
     boot2docker init
