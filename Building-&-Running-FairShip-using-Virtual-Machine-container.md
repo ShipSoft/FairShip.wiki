@@ -117,6 +117,9 @@ If you want to update container, change to FairShip folder and run
 
     ./vm/update.sh
 
+**NB:** this update will download only FairRoot, FairSoft images, not FairShip!!! To update FairShip, you need to run 'git pull' in you regular terminal command line (or whatever git client you are using). To avoid possible confusions working with git, please refer to the manual: 
+http://marklodato.github.io/visual-git-guide/
+
 ## Teardown (MAC)
 To destroy VM completely, run VirtualBox and remove FairShip_... machine or use helper script:
 
