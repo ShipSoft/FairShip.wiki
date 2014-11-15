@@ -33,7 +33,7 @@ in terminal session with proper environment variables:
     vm/vnc_server.sh
 
 in separate terminal session:
-  1. change to $FAIRROOT
+  1. change to $FAIRSHIP
   1. vm/vnc_client.sh
 
 (NB there are cases when 'vm/vnc_client.sh' didn't work properly, so you can run `vm/vnc_client.sh -n` and use address mentioned by this script to connect by VNC viewer manually. E.g.:
