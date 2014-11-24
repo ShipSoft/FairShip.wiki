@@ -51,4 +51,4 @@ so use **192.168.59.103:5900** in initial VNC viewer connection dialog window))
     error in run: Failed to start machine "boot2docker-vm": exit status 1
     error in run: VM "boot2docker-vm" is not running.
 
-**A:** go VirtualBox GUI and try to run VM 'boot2docker-vm' from there. 
+**A:** go VirtualBox GUI and run VM 'boot2docker-vm' from there. 
