@@ -141,3 +141,12 @@ To destroy VM completely, run VirtualBox and remove FairShip_... machine or use 
 > **Problem 2.**: I cannot connect to VNC server after running vm/vncserver.sh.
 
 **Solution:** you have to disable SELinux (edit `/etc/selinux/config`, update it `SELINUX=disabled`) and reboot
+
+> **Problem 3.** I don't have enough space on `/var`, but I have enough on `/media`
+
+**Solution:** 
+  1. service docker stop,
+  2. sudo mv /var/lib/docker /media 
+  3. ln -s /media/docker /var/lib/docker 
+  4. service docker start
+
