@@ -129,10 +129,10 @@ http://marklodato.github.io/visual-git-guide/
 
 > **Problem 3.** I don't have enough space on `/var`, but I have enough on `/media`
 
-**Solution:** 
+**Solution:** under `root` user (or `sudo su`):
 
     service docker stop
-    sudo mv /var/lib/docker /media 
+    mv /var/lib/docker /media 
     ln -s /media/docker /var/lib/docker 
     service docker start
 
