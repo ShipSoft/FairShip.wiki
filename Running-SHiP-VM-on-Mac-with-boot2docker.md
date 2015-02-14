@@ -11,7 +11,7 @@ This method should solve 'nfs: stale filehandle' problem
 ## Init VM proxy:
     boot2docker init
 
-## get up to date FairShip
+## Get up to date FairShip
 
     git clone https://github.com/ShipSoft/FairShip.git
     cd FairShip
@@ -26,15 +26,15 @@ or
 
 it will start boot2docker (proxy) VM and set all environment variables in terminal session
 
-## get latest SHiP images (if necessary)
+## Get latest SHiP images (if necessary)
     vm/update.sh
 
-## build SHiP
+## Build SHiP
     rm -rf build
     vm/build_ship.sh
 
 ## run simulation
-    ./vm/run.sh 'cd build; . ./config.sh; macro/run_simScript.py --Pythia8 --display'
+    vm/run.sh 'cd build; . ./config.sh; macro/run_simScript.py --Pythia8 --display'
 
 ## EventDisplay
 in terminal session with proper environment variables:
@@ -55,7 +55,7 @@ so use **192.168.59.103:5900** in initial VNC viewer connection dialog window))
 ## Update SHIP VM container
 If you want to update container, change to FairShip folder and run
 
-    ./vm/update.sh
+    vm/update.sh
 
 **NB:** this update will download only FairSoft, FairRoot VM images, not FairShip!!! To update FairShip, you need to run `git pull` in FairShip folder (or using other git clients). To avoid possible confusions working with git, please refer to the manual: 
 http://marklodato.github.io/visual-git-guide/
