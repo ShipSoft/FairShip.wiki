@@ -105,15 +105,6 @@ If you want to build & run manually, you can:
     source ./config.sh
     macro/run_simScript.py
 
-## Cleanup
-
-    ./vm/halt.sh  # or
-    ./vm/halt.sh pause
-
-to start it again, just change to this folder and run
-
-    ./vm/start.sh
-
 ## Update SHIP VM container
 If you want to update container, change to FairShip folder and run
 
@@ -121,12 +112,6 @@ If you want to update container, change to FairShip folder and run
 
 **NB:** this update will download only FairSoft + FairRoot images, not FairShip!!! To update FairShip, you need to run 'git pull' in you regular terminal command line (or whatever git client you are using). To avoid possible confusions working with git, please refer to the manual: 
 http://marklodato.github.io/visual-git-guide/
-
-## Teardown
-To destroy VM completely, run VirtualBox and remove FairShip_... machine or use helper script:
-
-    vm/destroy.sh 
-
 
 ## Troubleshooting
 
