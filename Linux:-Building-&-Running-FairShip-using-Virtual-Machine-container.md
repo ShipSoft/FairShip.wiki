@@ -5,7 +5,6 @@ Here are short instructions how to build & run SHIP software using Virtual Machi
    * 4GB+ HDD free (on `/var` (!) partition)
    * Linux with cgroups support (i.e. SLC6+, Ubuntu 12.04+):
    * Docker 1.0.0+ (https://docs.docker.com/installation/, `yum install docker-io; service docker start`)
-   * Vagrant 1.6.3+ (https://vagrantup.com)
 
 **NB**: check you can run docker by your regular user: `docker images` should return you list of images (it is OK if list is empty). In case it complains about connectivity, either you have to run all commands below with `sudo` or add yourself to `docker` group by `usermod -a -G docker $UNAME` and re-login afterwards.
 
