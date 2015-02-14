@@ -1,24 +1,33 @@
 This method should solve 'nfs: stale filehandle' problem
 ## Prerequisites
 
-  1. remove old docker (check version by running `docker version`)
-  1. install Docker 1.3+ (http://docs.docker.com/installation/mac/)
+  1. 4GB RAM
+  1. 4GB+ HDD free
+  1. Mac OS X 10.7+
+  1. Make sure you have Docker 1.3+ (http://docs.docker.com/installation/mac/)
   1. make sure you have correct docker client in path (run `docker version` to make sure version is 1.3+)
   1. make sure you have up to date version of VM proxy (run `boot2docker upgrade`)
 
 ## Init VM proxy:
     boot2docker init
 
-## update FairShip
+## get up to date FairShip
+
+    git clone https://github.com/ShipSoft/FairShip.git
+    cd FairShip
+
+or 
+   
     cd $FAIRSHIP
     git pull
 
 ## Start VM proxy
-    . vm/start_docker@mac.sh
+    source vm/start.sh
+
 it will start boot2docker (proxy) VM and set all environment variables in terminal session
 
 ## get latest SHiP images (if necessary)
-    docker pull anaderi/ocean:latest
+    vm/update.sh
 
 ## build SHiP
     rm -rf build
@@ -43,12 +52,26 @@ in separate terminal session:
 
 so use **192.168.59.103:5900** in initial VNC viewer connection dialog window))
 
+## Update SHIP VM container
+If you want to update container, change to FairShip folder and run
+
+    ./vm/update.sh
+
+**NB:** this update will download only FairSoft, FairRoot VM images, not FairShip!!! To update FairShip, you need to run `git pull` in FairShip folder (or using other git clients). To avoid possible confusions working with git, please refer to the manual: 
+http://marklodato.github.io/visual-git-guide/
+
+## Teardown
+To destroy VM completely, run VirtualBox and remove boot2docker-vm machine or use helper script:
+
+    vm/destroy.sh 
+
 ## Troubleshooting
 
 **Q:** After reboot VM doesn't start, and I see error message:
 
-    ~/FairShip> . vm/start_docker@mac.sh
+    ~/FairShip> source vm/start.sh
     error in run: Failed to start machine "boot2docker-vm": exit status 1
     error in run: VM "boot2docker-vm" is not running.
 
 **A:** go VirtualBox GUI and run VM 'boot2docker-vm' from there. 
+
