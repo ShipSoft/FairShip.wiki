@@ -13,9 +13,11 @@ Here are short instructions how to build & run SHIP software using Virtual Machi
 
 ### Linux:
 
-   * SLC6 or any Linux with cgroups support (see https://docs.docker.com/installation/centos/)
-   * Docker 1.0.0+ (yum install docker-io; service docker start)
-   * Vagrant 1.6.3 (https://dl.bintray.com/mitchellh/vagrant/vagrant_1.6.3.dmg)
+   * SLC6 or any Linux with cgroups support
+   * Docker 1.0.0+ (https://docs.docker.com/installation/, `yum install docker-io; service docker start`)
+   * Vagrant 1.6.3+ (https://vagrantup.com)
+
+**NB**: check you can run docker by your regular user: `docker images` should return you list of images (it is OK if list is empty). In case it complains about connectivity, either you have to run all commands below with `sudo` or add yourself to `docker` group by `usermod -a -G docker $UNAME` and re-login afterwards.
 
 ## Instructions
 after you’ve installed all prerequisites, simply checkout FairShip from git to any directory (say at $HOME): 
