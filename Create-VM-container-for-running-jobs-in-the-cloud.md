@@ -1,0 +1,40 @@
+Here are instructions on creating VM container for running jobs in the cloud
+
+## Prerequisites:
+  1. register at https://registry.hub.docker.com (preferably use same login as at you machine)
+  2. you are familiar with using VM containers for FairShip, and your FairShip folder is located at `$FAIRSHIP`
+  3. clone `git clone https://github.com/anaderi/skygrid.git` say, to ~/skygrid and set variable pointing to it, e.g. `export SKYGRID=~/skygrid` (or `git pull` to get to the latest version)
+  4. You have a script you want to run (say `macro/run_simScript.py`)
+  5. Your script should accept argument for output folder (like --out=output_dir, that takes a string)
+  6. Your script should accept argument for random seed generator (like --seed=123123, that takes integer number)
+
+
+## Actions
+1. `cd $FAIRSHIP`
+2. run `vm/create_container.sh [<tag>] [<username>] [<directory>]` upon successful completion it will print your container name
+  - it may complain that tag: 'username/ship-dev:tag' is already exists, it means you need to change tag parameter (increase it by one for example)
+3. test created container: `docker run -ti --rm <container_name> ls -l .` that should output contents of your `$FAIRSHIP/build` folder
+4. `cd $SKYGRID/test`
+5. `cp example_elena.json my_jd.json` and edit `my_jd.json` accordingly
+  - name of `app_container`, taken from step 2 (say `anaderi/ship-dev:0.0.15`)
+  - name of `env_container`, should reference current FairSoft/FairRoot VM image (say `anaderi/ocean:0.6.1`)
+  - command: `cmd`. 
+  **NB:** It is command that will be executed inside container and which should run your script. The command probably should start with `. config.sh;` to prepare needed environment variables
+  - arguments: `args`, it is a JSON of arguments to your script
+6. test job descriptor
+  - `./test_local.sh my_jd.json`
+  - examine output folder, if you are happy with its contents, proceed to the next step
+7. upon successful testing,
+  - push created container `docker push <container_name>`
+  - send job descriptor to [andrey.ustyuzhanin@cern.ch](mailto:andrey.ustyuzhanin@cern.ch)
+
+Example of valid JobDescriptor can be found [here](https://github.com/anaderi/skygrid/blob/master/test/example_elena.json)
+
+TODO: set name of ENV containers by its name instead of JOB_X_CNT
+
+## Troubleshooting
+
+> **Q:** ValueError: Expecting property name: line 10 column 3 (char 189)
+output:
+
+**A:** means you have comma right before closing curled bracket in job descriptor, just remove it. 
