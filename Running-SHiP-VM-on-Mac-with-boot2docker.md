@@ -33,7 +33,7 @@ it will start boot2docker (proxy) VM and set all environment variables in termin
     rm -rf build
     vm/build_ship.sh
 
-## run simulation
+## Run simulation
     vm/run.sh 'cd build; . ./config.sh; macro/run_simScript.py --Pythia8 --display'
 
 ## EventDisplay
