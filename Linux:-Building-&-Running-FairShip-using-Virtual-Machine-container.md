@@ -16,22 +16,22 @@ after you’ve installed all prerequisites, simply checkout FairShip from git to
     cd FairShip
     ./vm/start.sh
 
-It will just download docker container image into docker and will be ready to start as soon as download completes. Don't worry about following message:
+It will just download docker container image into docker and will be ready to start as soon as download completes. The following output means everything is OK.
 
-> ubuntu:/media/LHCb_software/slc6/ShipSoft/FairShip> sudo vm/start.sh
-> Bringing machine 'ship-container' up with 'docker' provider...
-> ==> ship-container: Creating the container...
->     ship-container:   Name: FairShip_ship-container_1423839837
->     ship-container:  Image: anaderi/ocean:latest
->     ship-container: Volume: /vagrant:/opt/ship
->     ship-container: Volume: /media/eea14ae6-9af4-4eab-b166-916fb9879d15/slc6/ShipSoft/FairShip:/vagrant
->     ship-container: 
->     ship-container: Container created: 9b8bfe78b763b421
-> ==> ship-container: Starting container...
-> ==> ship-container: Provisioners will not be run since container doesn't support SSH.
-> hint: export DOCKER_HOST=tcp://:2375
+    ubuntu:/media/LHCb_software/slc6/ShipSoft/FairShip> sudo vm/start.sh
+    Bringing machine 'ship-container' up with 'docker' provider...
+    ==> ship-container: Creating the container...
+        ship-container:   Name: FairShip_ship-container_1423839837
+        ship-container:  Image: anaderi/ocean:latest
+        ship-container: Volume: /vagrant:/opt/ship
+        ship-container: Volume: /media/eea14ae6-9af4-4eab-b166-916fb9879d15/slc6/ShipSoft/FairShip:/vagrant
+        ship-container: 
+        ship-container: Container created: 9b8bfe78b763b421
+    ==> ship-container: Starting container...
+    ==> ship-container: Provisioners will not be run since container doesn't support SSH.
+    hint: export DOCKER_HOST=tcp://:2375
 
-Upon completion you should be able to build FairShip soft inside docker container:
+Upon completion you should be able to build FairShip inside docker container:
 
     vm/build_ship.sh
 
@@ -55,7 +55,7 @@ output should look like this:
     [100%] Generating ../lib/libgenfit.rootmap
     [100%] Built target libgenfit.rootmap
 
-Upon successful building you can run one of ShipSoft scripts:
+Upon successful building you can run one of FairShip scripts:
 
     ./vm/run.sh 'cd build; . ./config.sh; macro/run_simScript.py'
 
