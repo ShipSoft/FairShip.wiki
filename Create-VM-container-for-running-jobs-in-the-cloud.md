@@ -17,7 +17,7 @@ Here are instructions on creating VM container for running jobs in the cloud
 4. `cd $SKYGRID/test`
 5. `cp example_elena.json my_jd.json` and edit `my_jd.json` accordingly
   - name of `app_container`, taken from step 2 (say `anaderi/ship-dev:0.0.15`)
-  - name of `env_container`, should reference current FairSoft/FairRoot VM image (say `anaderi/ocean:0.6.1`)
+  - name of `env_container`, should reference current FairSoft/FairRoot VM image, see output of `docker images` (say `anaderi/ocean:0.6.1`)
   - command: `cmd`. 
   **NB:** It is command that will be executed inside container and which should run your script. The command probably should start with `. config.sh;` to prepare needed environment variables
   - arguments: `args`, it is a JSON of arguments to your script
