@@ -1,3 +1,5 @@
+**These instructions are obsoleted by [new ones](https://github.com/ShipSoft/FairShip/wiki/Running-SHiP-VM-on-Mac-with-boot2docker).**
+
 Here are short instructions how to build & run SHIP software using Virtual Machines:
 
 ## Prerequisites:
