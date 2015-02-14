@@ -84,7 +84,7 @@ then 1) run VNC server:
 
     vm/vnc_server.sh
 
-and 2) run VNC Viewer (e.g. [RealVNC](http://www.realvnc.com/download/)) and connect to `localhost:6900` (MAC) or vnc://localhost:5900 (Linux), wait till a VNC draws black screen, double click on it, select Xterm, and inside new Xterm window type:
+and 2) run VNC Viewer (e.g. [RealVNC](http://www.realvnc.com/download/)) and connect to vnc://localhost:5900 (Linux), wait till a VNC draws black screen, double click on it, select Xterm, and inside new Xterm window type:
 
     cd build
     . config.sh
