@@ -131,7 +131,7 @@ http://marklodato.github.io/visual-git-guide/
 
 **Solution:** 
 
-    service docker stop,
+    service docker stop
     sudo mv /var/lib/docker /media 
     ln -s /media/docker /var/lib/docker 
     service docker start
