@@ -3,20 +3,10 @@ Here are short instructions how to build & run SHIP software using Virtual Machi
 ## Prerequisites:
 ### General:
    * 4GB RAM 
-   * 4GB+ HDD free (in case of Linux, on /var partition)
-
-### MAC:
-
+   * 4GB+ HDD free
    * Mac OS X 10.7+
-   * Virtual Box 4.3.12 (https://www.virtualbox.org/wiki/Downloads)
-   * Vagrant 1.6.3 (https://dl.bintray.com/mitchellh/vagrant/vagrant_1.6.3.dmg)
-
-### Linux (SLC6+, Ubuntu 12.04+):
-
-   * Docker 1.0.0+ (https://docs.docker.com/installation/, `yum install docker-io; service docker start`)
-   * Vagrant 1.6.3+ (https://vagrantup.com)
-
-**NB**: check you can run docker by your regular user: `docker images` should return you list of images (it is OK if list is empty). In case it complains about connectivity, either you have to run all commands below with `sudo` or add yourself to `docker` group by `usermod -a -G docker $UNAME` and re-login afterwards.
+   * Virtual Box 4.3.12+ (https://www.virtualbox.org/wiki/Downloads)
+   * Vagrant 1.6.3+ (https://dl.bintray.com/mitchellh/vagrant/vagrant_1.6.3.dmg)
 
 ## Instructions
 after you’ve installed all prerequisites, simply checkout FairShip from git to any directory (say at $HOME): 
@@ -25,9 +15,7 @@ after you’ve installed all prerequisites, simply checkout FairShip from git to
     cd FairShip
     ./vm/start.sh
 
-On MAC it will create & start VM proxy container (inside VirtualBox) that will download images of all required software and linux image with all run-time libraries & compilers installed. It will take some time (download of ~2GB) and space on you HDD (~4GB). As it finishes, it will mount you current folder to VM container at /opt/ship/FairShip via NFS, so it may ask your MacOSX root password in the process.
-
-On Linux it will just download docker container image into docker and will be ready to start as soon as download completes.
+It will create & start VM proxy container (inside VirtualBox) that will download images of all required software and linux image with all run-time libraries & compilers installed. It will take some time (download of ~2GB) and space on you HDD (~4GB). As it finishes, it will mount you current folder to VM container at /opt/ship/FairShip.
 
 Upon completion you should be able to build FairShip soft inside docker container:
 
@@ -81,7 +69,7 @@ then 1) run VNC server:
 
     vm/vnc_server.sh
 
-and 2) run VNC Viewer (e.g. [RealVNC](http://www.realvnc.com/download/)) and connect to `localhost:6900` (MAC) or vnc://localhost:5900 (Linux), wait till a VNC draws black screen, double click on it, select Xterm, and inside new Xterm window type:
+and 2) run VNC Viewer (e.g. [RealVNC](http://www.realvnc.com/download/)) and connect to `localhost:6900`, wait till a VNC draws black screen, double click on it, select Xterm, and inside new Xterm window type:
 
     cd build
     . config.sh
@@ -102,7 +90,7 @@ If you want to build & run manually, you can:
     source ./config.sh
     macro/run_simScript.py
 
-## Cleanup (MAC)
+## Cleanup
 you can logout from VM and halt (or pause) it:
 
     > exit
@@ -111,17 +99,17 @@ you can logout from VM and halt (or pause) it:
 
 to start it again, just change to this folder and run
 
-    ./vm/start.sh # NB it may ask for root password to mount NFS again
+    ./vm/start.sh
 
 ## Update SHIP VM container
 If you want to update container, change to FairShip folder and run
 
     ./vm/update.sh
 
-**NB:** this update will download only FairRoot, FairSoft images, not FairShip!!! To update FairShip, you need to run 'git pull' in you regular terminal command line (or whatever git client you are using). To avoid possible confusions working with git, please refer to the manual: 
+**NB:** this update will download only FairSoft, FairRoot images, not FairShip!!! To update FairShip, you need to run 'git pull' in you regular terminal command line (or whatever git client you are using). To avoid possible confusions working with git, please refer to the manual: 
 http://marklodato.github.io/visual-git-guide/
 
-## Teardown (MAC)
+## Teardown
 To destroy VM completely, run VirtualBox and remove FairShip_... machine or use helper script:
 
     vm/destroy.sh 
@@ -142,7 +130,3 @@ To destroy VM completely, run VirtualBox and remove FairShip_... machine or use 
     2014/10/08 18:00:52 Error response from daemon: Cannot start container 583dabcfea1eaf476939831da86454813287476d3c0172e62d43b8a64b8a9603: lstat /vagrant: stale NFS file handle
 
 **Solution:** It means that clock of Docker proxy VM has creeped a little bit. Can be cured by restarting proxy container: `vm/halt.sh && vm/start.sh` 
-
-> **Problem 3.**: under Linux I cannot connect to VNC server after running vm/vncserver.sh.
-
-**Solution:** you have to disable SELinux (edit `/etc/selinux/config`, update it `SELINUX=disabled`) and reboot
