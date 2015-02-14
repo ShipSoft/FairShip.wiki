@@ -11,9 +11,8 @@ Here are short instructions how to build & run SHIP software using Virtual Machi
    * Virtual Box 4.3.12 (https://www.virtualbox.org/wiki/Downloads)
    * Vagrant 1.6.3 (https://dl.bintray.com/mitchellh/vagrant/vagrant_1.6.3.dmg)
 
-### Linux:
+### Linux (SLC6+, Ubuntu 12.04+):
 
-   * SLC6 or any Linux with cgroups support
    * Docker 1.0.0+ (https://docs.docker.com/installation/, `yum install docker-io; service docker start`)
    * Vagrant 1.6.3+ (https://vagrantup.com)
 
