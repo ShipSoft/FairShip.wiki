@@ -21,11 +21,12 @@ Here are instructions on creating VM container for running jobs in the cloud
   - command: `cmd`. 
   **NB:** It is command that will be executed inside container and which should run your script. The command probably should start with `. config.sh;` to prepare needed environment variables
   - arguments: `args`, it is a JSON of arguments to your script
-6. test job descriptor
+6. push created container to Docker registry
+  - `docker push <container_name>`
+7. test job descriptor
   - `./test_local.sh my_jd.json`
   - examine output folder, if you are happy with its contents, proceed to the next step
-7. upon successful testing,
-  - push created container `docker push <container_name>`
+8. upon successful testing,
   - send job descriptor to [andrey.ustyuzhanin@cern.ch](mailto:andrey.ustyuzhanin@cern.ch)
 
 Example of valid JobDescriptor can be found [here](https://github.com/anaderi/skygrid/blob/master/test/example_elena.json)
