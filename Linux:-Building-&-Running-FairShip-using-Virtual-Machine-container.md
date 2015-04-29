@@ -21,7 +21,7 @@ It will just download docker container image into docker and will be ready to st
     Bringing machine 'ship-container' up with 'docker' provider...
     ==> ship-container: Creating the container...
         ship-container:   Name: FairShip_ship-container_1423839837
-        ship-container:  Image: anaderi/ocean:latest
+        ship-container:  Image: anaderi/fairroot:latest
         ship-container: Volume: /vagrant:/opt/ship
         ship-container: Volume: /media/eea14ae6-9af4-4eab-b166-916fb9879d15/slc6/ShipSoft/FairShip:/vagrant
         ship-container: 
@@ -116,9 +116,9 @@ http://marklodato.github.io/visual-git-guide/
 
 > **Problem 1.** if you see output like this upon VM start:
 
-    Stderr: Unable to find image 'anaderi/ocean:latest' locally
-    Pulling repository anaderi/ocean
-    2014/07/07 17:04:35 Get https://cdn-registry-1.docker.io/v1/repositories/anaderi/ocean/tags: dial tcp 107.22.52.107:443: connection timed out
+    Stderr: Unable to find image 'anaderi/fairroot:latest' locally
+    Pulling repository anaderi/fairroot
+    2014/07/07 17:04:35 Get https://cdn-registry-1.docker.io/v1/repositories/anaderi/fairroot/tags: dial tcp 107.22.52.107:443: connection timed out
     
 **Solution:** it means, you have connectivity troubles with docker registry, run `vm/start.sh` later
 
@@ -134,4 +134,3 @@ http://marklodato.github.io/visual-git-guide/
     mv /var/lib/docker /media 
     ln -s /media/docker /var/lib/docker 
     service docker start
-
