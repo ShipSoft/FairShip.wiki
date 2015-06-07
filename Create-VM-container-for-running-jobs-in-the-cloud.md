@@ -13,7 +13,7 @@ Here are instructions on creating VM container for running jobs in the cloud
 upon successful completion it will print your container name (<username>/<tag>)
 4. test created container: `docker run -ti --rm <container_name> ls -l .` that should output contents of your `$FAIRSHIP/build` folder
 5. upon successful testing, you can push the container to the registry: `docker push <container_name>`
-6. create job descriptor (see example at JobDescripor)
+6. create job descriptor (see example at [JobDescripor](https://github.com/ShipSoft/FairShip/wiki/Job-Descriptor))
   and send it to [andrey.ustyuzhaninATcern.ch](mailto:andrey.ustyuzhaninATcern.ch) along with information on how many times you want to run this job (say, generate 10B of events).
 
 ## Testing your container 
