@@ -10,7 +10,7 @@ Here are instructions on creating VM container for running jobs in the cloud
 1. clone FairShip: ```git clone git@github.com:ShipSoft/FairShip.git; export FAIRSHIP=`pwd`/FairShip```
 2. build FairShip: `cd $FAIRSHIP; vm/build_ship.sh` 
 3. run `vm/create_container.sh [<tag>] [<username>] [<directory>]`, e.g.:  `vm/create_container.sh 0.1.9 anaderi build`
-upon successful completion it will print your container name (<username>/<tag>)
+upon successful completion it will print your container name (`<username>/<tag>`)
 4. test created container: `docker run -ti --rm <container_name> ls -l .` that should output contents of your `$FAIRSHIP/build` folder
 5. upon successful testing, you can push the container to the registry: `docker push <container_name>`
 6. create job descriptor (see example at [JobDescripor](https://github.com/ShipSoft/FairShip/wiki/Job-Descriptor))
