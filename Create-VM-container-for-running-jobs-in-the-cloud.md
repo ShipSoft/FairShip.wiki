@@ -3,37 +3,43 @@ Here are instructions on creating VM container for running jobs in the cloud
 ## Prerequisites:
   1. register at https://registry.hub.docker.com (preferably use same login as at you machine)
   2. you are familiar with using VM containers for FairShip, and your FairShip folder is located at `$FAIRSHIP`
-  3. clone `git clone https://github.com/anaderi/skygrid.git` say, to ~/skygrid and set variable pointing to it, e.g. `export SKYGRID=~/skygrid` (or `git pull` to get to the latest version)
-  4. You have a script you want to run (say `macro/run_simScript.py`)
-  5. Your script should accept argument for output folder (like --out=output_dir, that takes a string)
-  6. Your script should accept argument for random seed generator (like --seed=123123, that takes integer number)
-
+  3. there is a script at `$FAIRSHIP/build` you want to run inside container (say `macro/run_simScript.py`)
+    - it should accept argument for output folder (like --out=output_dir, that takes a string)
 
 ## Actions
-1. `cd $FAIRSHIP`
-2. run `vm/create_container.sh [<tag>] [<username>] [<directory>]` upon successful completion it will print your container name
-  - it may complain that tag: 'username/ship-dev:tag' is already exists, it means you need to change tag parameter (increase it by one for example)
-3. test created container: `docker run -ti --rm <container_name> ls -l .` that should output contents of your `$FAIRSHIP/build` folder
-4. `cd $SKYGRID/test`
-5. `cp example_elena.json my_jd.json` and edit `my_jd.json` accordingly
+1. clone FairShip: ```git clone git@github.com:ShipSoft/FairShip.git; export FAIRSHIP=`pwd`/FairShip```
+2. build FairShip: `cd $FAIRSHIP; vm/build_ship.sh` 
+3. run `vm/create_container.sh [<tag>] [<username>] [<directory>]`, e.g.:  `vm/create_container.sh 0.1.9 anaderi build`
+upon successful completion it will print your container name (<username>/<tag>)
+4. test created container: `docker run -ti --rm <container_name> ls -l .` that should output contents of your `$FAIRSHIP/build` folder
+5. upon successful testing, you can push the container to the registry: `docker push <container_name>`
+6. create job descriptor (see example at JobDescripor)
+  and send it to [andrey.ustyuzhaninATcern.ch](mailto:andrey.ustyuzhaninATcern.ch) along with information on how many times you want to run this job (say, generate 10B of events).
+
+## Testing your container 
+
+___obsolete___
+
+  1. clone `git clone https://github.com/anaderi/skygrid.git` say, to ~/skygrid and set variable pointing to it, e.g. `export SKYGRID=~/skygrid` (or `git pull` to get to the latest version)
+  4. `cd $SKYGRID/test`
+  5. `cp example_elena.json my_jd.json` and edit `my_jd.json` accordingly
   - name of `app_container`, taken from step 2 (say `anaderi/ship-dev:0.0.15`)
   - name of `env_container`, should reference current FairSoft/FairRoot VM image, see output of `docker images` (say `anaderi/ocean:0.6.1`)
   - command: `cmd`. 
   **NB:** It is command that will be executed inside container and which should run your script. The command probably should start with `. config.sh;` to prepare needed environment variables
   - arguments: `args`, it is a JSON of arguments to your script
-6. push created container to Docker registry
+  6. push created container to Docker registry
   - `docker push <container_name>`
-7. test job descriptor
+  7. test job descriptor
   - `./test_local.sh my_jd.json`
   - examine output folder, if you are happy with its contents, proceed to the next step
-8. upon successful testing,
-  - send job descriptor to [andrey.ustyuzhanin@cern.ch](mailto:andrey.ustyuzhanin@cern.ch)
-
-Example of valid JobDescriptor can be found [here](https://github.com/anaderi/skygrid/blob/master/test/example_elena.json)
-
-TODO: set name of ENV containers by its name instead of JOB_X_CNT
 
 ## Troubleshooting
+
+> **Q**:  after running `vm/create_container.sh` it says: 'username/ship-dev:tag' is already exists
+
+**A:** it means you already have image with that `<user>/<tag>`, so you need to change tag parameter (increase it to avoid the conflict)
+
 
 > **Q:** ValueError: Expecting property name: line 10 column 3 (char 189)
 output:
