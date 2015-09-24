@@ -51,6 +51,13 @@ in separate terminal session:
     Connecting to: 192.168.59.103:5900
 
 so use **192.168.59.103:5900** in initial VNC viewer connection dialog window))
+wait till a VNC draws black screen, double click on it, select `Xterm`, and inside new `Xterm` window type:
+
+    cd build
+    . config.sh
+    python -i macro/eventDisplay.py -f ship.10.0.Pythia8-TGeant4_D.root -g geofile_full.10.0.Pythia8-TGeant4_D.root
+
+this will open EventDisplay. After you've finished, close VNC client and stop VNC server by `^C`.
 
 ## Update SHIP VM container
 If you want to update container, change to FairShip folder and run
@@ -74,4 +81,3 @@ To destroy VM completely, run VirtualBox and remove boot2docker-vm machine or us
     error in run: VM "boot2docker-vm" is not running.
 
 **A:** go VirtualBox GUI and run VM 'boot2docker-vm' from there. 
-
