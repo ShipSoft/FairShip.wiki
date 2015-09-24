@@ -1,4 +1,3 @@
-This method should solve 'nfs: stale filehandle' problem
 ## Prerequisites
 
   1. 4GB RAM
