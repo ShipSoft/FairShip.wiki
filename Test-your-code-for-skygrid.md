@@ -1,5 +1,3 @@
-## How do I test my code before running into skygrid?
-
 First you need a docker installed:
 
 * OS X or Windows you can use [Kitematic](https://kitematic.com/)
@@ -13,6 +11,9 @@ cd ship_test
 mkdir input
 mkdir output
 git clone GIT_REPO_WITH_MY_CODE `pwd`/input
+# Download any other data needed to `pwd`/input
+
+
 docker run -ti -v `pwd`/input:/input `pwd`/output:/output anaderi/fairroot:latest
 # Run your code inside container
 ```
