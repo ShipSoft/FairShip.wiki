@@ -1,7 +1,7 @@
 First you need a docker installed:
 
 * **OS X or Windows**: you can use [Docker Toolbox](https://www.docker.com/toolbox). Also, check version of Virtualbox installed with Docker Toolbox. It should be 5.0.5 or greater. You can download fresh version [here](https://www.virtualbox.org/wiki/Downloads)
-* **Linux**: google "install docker %MY_DISTRO%"
+* **Linux**: ~~google~~Yandex ["install docker %MY_DISTRO%"](https://yandex.ru/search/?text=install%20docker&lr=10444)
 
 Second, you need to do something like this:
 ```bash
