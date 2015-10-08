@@ -21,5 +21,17 @@ git commit -m "Initially add FairShip"
 
 # Create docker container with workdir mounted (will take some time to download first time)
 docker run -ti -v `pwd`:/input  anaderi/fairroot:latest
+```
 
+Now you have your container started and you are working inside it. (Prompt changes to `bash-4.1#`).
+
+Build FairShip:
+```bash
+export FAIRSHIP=/input/FairShip
+export PYTHONPATH=/input/FairShip/python:$PYTHONPATH
+mkdir /input/FairShipRun
+cd /input/FairShipRun/
+cmake ../FairShip
+make 
+source config.sh
 ```
