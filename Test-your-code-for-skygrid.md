@@ -5,14 +5,21 @@ First you need a docker installed:
 
 Second, you need to do something like this:
 ```bash
-mkdir ship_test
-cd ship_test
-mkdir input
-mkdir output
-git clone GIT_REPO_WITH_MY_CODE `pwd`/input
-# Download any other data needed to `pwd`/input
+# <If you use OS X>
+docker-machine create --driver virtualbox ship
+eval "$(docker-machine env ship)" # should be done each time you use docker. Put this in .bash_profile
+# </If you use OS X>
 
+# Create your workdir
+mkdir my-workdir
+cd my-workdir
 
-docker run -ti -v `pwd`/input:/input `pwd`/output:/output anaderi/fairroot:latest
-# Run your code inside container
+# Create git repo and get FairShip: 
+git init
+git submodule add https://github.com/ShipSoft/FairShip.git
+git commit -m "Initially add FairShip"
+
+# Create docker container with workdir mounted (will take some time to download first time)
+docker run -ti -v `pwd`:/input  anaderi/fairroot:latest
+
 ```
