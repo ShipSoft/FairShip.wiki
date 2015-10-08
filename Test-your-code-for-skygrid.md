@@ -58,6 +58,7 @@ After you tested your code inside container, you can mail us
 
 1. Your repository
 2. Commandline to execute your code
+
 to skygrid-users@cern.ch 
 
 If you have any questions you can also ask them on this mailing list.
