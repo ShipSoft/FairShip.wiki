@@ -35,3 +35,11 @@ cmake ../FairShip
 make 
 source config.sh
 ```
+
+Now, outside docker, you can change your files in `my-workdir` and commit them to git:
+```bash
+# Make some changes
+git add FairShipRun
+git commit -m "Updated FairShipRun"
+```
+
