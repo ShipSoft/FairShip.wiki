@@ -50,7 +50,7 @@ git commit -m "Updated FairShipRun"
 
 
 You'll need to create repository on github for your code and push your changes there:
-```
+```bash
 # (outside container)
 git remote add origin git@github.com:YOUR_USERNAME/YOUR_REPO.git
 git push -u origin master
