@@ -39,7 +39,9 @@ source config.sh
 
 Now you can work in `my-workdir`, change files in `FairShipRun` and commit them to git:
 ```bash
-# Make some changes
+# ...Make some changes...
+
+# (outside container)
 git add FairShipRun
 git commit -m "Updated FairShipRun"
 ```
@@ -49,6 +51,7 @@ git commit -m "Updated FairShipRun"
 
 You'll need to create repository on github for your code and push your changes there:
 ```
+# (outside container)
 git remote add origin git@github.com:YOUR_USERNAME/YOUR_REPO.git
 git push -u origin master
 ```
