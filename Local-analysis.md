@@ -30,5 +30,5 @@ sudo yum -y install \
 	python-devel \
 	libxml2-devel \
 	python-mtTkinter
-
+sudo yum -y install x11vnc libpng xterm twm
 ```
