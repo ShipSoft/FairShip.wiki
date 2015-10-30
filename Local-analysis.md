@@ -7,11 +7,31 @@ cd ship-work
 vagrant init alexeym/scientificlinux-6.5
 vagrant up --provider virtualbox
 ```
-
 3.  In the same dir, save your ssh config
 ```
 vagrant ssh-config | sed 's/Host\ default/Host\ shipvm/g' >> ~/.ssh/config
 ```
-
 4. Cool, now you can `ssh -Y shipvm`
+**TIP**: `ship-work` directory created in step 2 is available in your vm in `/vagrant` folder.
+
+5. After sshing to vm, you'll need to do some magic:
+```
+sudo yum -y update
+sudo yum -y install \
+	which file bc bash-completion man \
+	unzip tar patch \
+	cmake \
+	gcc-c++ \
+	gcc-gfortran \
+	compat-gcc-34-g77 \
+	git subversion \
+	xorg-x11-xauth \
+	libX11-devel libXpm-devel libXmu-devel libXft-devel libXext-devel \
+	mesa-libGL-devel mesa-libGLU-devel \
+	expat-devel \
+	python-devel \
+	libxml2-devel \
+	python-mtTkinter
+
+```
 
