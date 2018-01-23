@@ -54,19 +54,24 @@ You should be redirected to your own version of the repository, which is at this
 
 *To be done once.*
 
-Take these git configuration files. 
+#### Set your name:
 
-    $ cp /afs/cern.ch/user/r/rdm/public/ShipGit/.gitconfig ~
-    $ cp /afs/cern.ch/user/r/rdm/public/ShipGit/.gitignore ~
+```bash
+$ git config --global user.name "Mona Lisa"
+```
 
-The first one contains several aliases that make it easier to use Git from the command line, 
-and tells Git about your email address and your GitHub account.
+#### Set your email:
 
-The second one contains the patterns of the files that you don't want Git to see. 
+```bash
+$ git config --global user.email "email@example.com"
+```
 
-**Check the contents of these files, and make sure to change user names, paths, and email addresses as necessary.**
+It is recommended that you also set the following options:
 
-*In the rest of this tutorial, it is assumed that you are using this Git config file.*
+```bash
+$ git config --global core.autocrlf input
+$ git config --global core.whitespace trailing-space,space-before-tab
+```
 
 ## Getting the code 
 
