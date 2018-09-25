@@ -69,7 +69,6 @@ $ git config --global user.email "email@example.com"
 It is recommended that you also set the following options:
 
 ```bash
-$ git config --global core.autocrlf input
 $ git config --global core.whitespace trailing-space,space-before-tab
 ```
 
