@@ -99,7 +99,7 @@ This printout means that you have one remote repository called `origin` here, wh
 
 Check the commit history in your newly created local repository
 
-    $ git l
+    $ git log
 
 At the top, you should see the commit to which two branches are pointing to: 
 
@@ -188,7 +188,7 @@ Now merge official/master into master:
 
 Check the situation:
 
-    $ git l
+    $ git log
     $ git branch -a -v
     * master                  2826522 [ahead 9] Merge pull request #2 from dyk/master
       remotes/official/master 2826522 Merge pull request #2 from dyk/master
@@ -258,7 +258,7 @@ Then, let's commit the new directory with its text file to the git_test branch
 
     $ git add .  # add the current directory (YOUR_USER_NAME)
     $ git commit -m 'testing git'
-    $ git l
+    $ git log
 
 Now that the change has been committed to the local repository, we need to push it to your GitHub fork:
 
@@ -299,7 +299,7 @@ Please always follow the recommendations below:
 * feel free to commit often to your local repository, but do not create pull request for small incremental changes.
 * if you're working on a given topic, always create a branch for it, e.g. pythia_interface. You may commit many times to this branch in your local repository. When you have something solid (at the very least the code must compile) or when somebody needs your code, create a pull request to the official FairShip repository.
 * always provide a meaningful commit comment.
-* commit comments should be like as below, so that they show up correctly e.g. when people do `git l`:
+* commit comments should be like as below, so that they show up correctly e.g. when people do `git log`:
 
         first version of a pythia interface # this line should be a short 1 liner
 
