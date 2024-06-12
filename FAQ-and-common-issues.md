@@ -10,7 +10,13 @@
 
 # Common issues
 
+## aliBuild is trying to build packages that should be taken from the system/CVMFS
+
+On some platforms (e.g. SLC9), aliBuild does not use *any* packagres from the system. To make sure system packages can be used where possible, pass the `--always-prefer-system` flag.
+
 ## Scary git message about loading an unsafe directory
+
+*This issue should be solved as of [aliBuild 1.17.3](https://github.com/alisw/alibuild/releases/tag/v1.17.3)*
 
 This is a recent-ish [change in git](https://github.blog/2022-04-18-highlights-from-git-2-36/#stricter-repository-ownership-checks) you might have to tell git to treat `shipdist` as a safe directory the first time you set up the SHiP environment:
 
