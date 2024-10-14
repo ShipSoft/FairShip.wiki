@@ -12,3 +12,4 @@ General guidelines to improve the quality and readability of our C++ code. For p
 ## FairRoot/FairShip specific
 
 * Prefer `LOG(SEVERITY)` macros to `std::cout` or the older `FairLogger->Severity(...)` methods.
+* ALWAYS use `TFile::Open` instead of using the `TFile` constructor directly
