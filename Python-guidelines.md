@@ -9,3 +9,6 @@ General guidelines to improve the quality and readability of our python code. Fo
 * NEVER run non-trivial code at the top-level scope of your module, so that it can be imported without side-effects. INSTEAD, hide this code behind an `if __name__ == "__main__":` condition
 
 ## FairRoot/FairShip specific
+
+* PREFER STL vectors or RVecs over TVectorT
+* PREFER STL containers or RTensor over TMatrix
