@@ -15,3 +15,4 @@ General guidelines to improve the quality and readability of our C++ code. For p
 * ALWAYS use `TFile::Open` instead of using the `TFile` constructor directly
 * PREFER STL vectors or RVecs over TVectorT
 * PREFER STL containers or RTensor over TMatrix
+* PREFER using RRangeCast over manual casting when iterating over TCollections (e.g. TClonesArrays)
