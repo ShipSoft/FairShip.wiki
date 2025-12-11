@@ -11,5 +11,7 @@ General guidelines to improve the quality and readability of our python code. Fo
 
 ## FairRoot/FairShip specific
 
-* PREFER STL vectors or RVecs over TVectorT
+* PREFER STL vectors or RVecs or GenVector over TVectorT
 * PREFER STL containers or RTensor over TMatrix
+* PREFER using `len()` instead of `.size()` and `.GetEntries()` (supported for
+  STL containers, TCAs, TTrees, Pythia8 events and many other data types)
