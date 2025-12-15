@@ -80,15 +80,15 @@ The SplitCal has four primary roles in the SHiP apparatus: enhance particle iden
 
 The performance metrics as currently envisaged are thus as follows:
 
-## For particle identification, a measure of the diagonality of the confusion matrix (difference in Frobenius norms)
+**For particle identification**, a measure of the diagonality of the confusion matrix (difference in Frobenius norms)
 
-## For background rejection, a dedicated study with metrics to be determined
+**For background rejection**, a dedicated study with metrics to be determined
 
-## The energy resolution calibration
+**The energy resolution calibration**
 
-## Tracks: track resolution as a function of particle energy
+**Tracks**: track resolution as a function of particle energy
 
-## Vertex: vertex resolution as a function of track energy and true vertex location.
+**Vertex**: vertex resolution as a function of track energy and true vertex location.
 
 
 
