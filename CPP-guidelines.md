@@ -11,6 +11,7 @@ See also the [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/Cp
 * AVOID raw pointers in favour of smart-pointers (`unique_ptr`, `shared_ptr`, `weak_ptr`)
 * PREFER STL containers over ROOT containers or C-style arrays.
 
+
 ## FairRoot/FairShip specific
 
 * PREFER `LOG(SEVERITY)` macros to `std::cout` or the older `FairLogger->Severity(...)` methods.
@@ -18,3 +19,4 @@ See also the [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/Cp
 * PREFER STL vectors or RVecs over TVectorT
 * PREFER STL containers or RTensor over TMatrix
 * PREFER using RRangeCast over manual casting when iterating over TCollections (e.g. TClonesArrays)
+* PREFER `std::string` over `const char*` and `TString`
