@@ -1,5 +1,7 @@
 General guidelines to improve the quality and readability of our python code. For python, see the [C++ guidelines](https://github.com/ShipSoft/FairShip/wiki/CPP-guidelines).
 
+The [Google](https://google.github.io/styleguide/pyguide.html) style guide is a useful reference, but frequently too opinionated.
+
 ## General
 
 * PREFER iterating over containers to indexing containers manually
